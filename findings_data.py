@@ -92,7 +92,14 @@ def main(a: int, b: int) -> None:
                 continue
             new = rows_at(con, t, b)
             print(f"\n### {t} ({len(e['added'])})\n")
-            for item in e["added"][:200]:
+            if t == "results":  # totals first: by condition, and by model
+                from collections import Counter
+                rs = [new.get(i["iri"], {}) for i in e["added"]]
+                by_cond = Counter(f"{short(r.get('suite'))} / {short(r.get('perturbation')) or 'none'}" for r in rs)
+                by_model = Counter(models.get(r.get("model"), {}).get("title", short(r.get("model"))) for r in rs)
+                print("by suite / perturbation: " + "; ".join(f"{k} {v}" for k, v in by_cond.most_common()) + "\n")
+                print("by model: " + "; ".join(f"{k} {v}" for k, v in by_model.most_common()) + "\n")
+            for item in e["added"]:
                 r = new.get(item["iri"], {})
                 label = r.get("title") or r.get("claim") or ""
                 if t == "results":
