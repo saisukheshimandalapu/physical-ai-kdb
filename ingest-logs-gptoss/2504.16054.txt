@@ -1,0 +1,5 @@
+# dropped after every retry
+
+# notes
+pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training π 0-FAST+Flow on robot action data: no dataset row with that name and no collection method given; skipped

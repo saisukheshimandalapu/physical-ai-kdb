@@ -1,0 +1,17 @@
+# dropped after every retry
+pages 7-9: model RT-1 (Converged): page 7: 'RT-1 trained to convergence (RT-1⟨3⟩ (Converged)), RT-1 at 15%⟨4⟩ of training steps (RT-1 (15%)), and RT-1 at the beginning of training (RT-1 (Begin)).' is not on that page word for word
+pages 7-9: model RT-1 (15%): page 7: 'RT-1 trained to convergence (RT-1⟨3⟩ (Converged)), RT-1 at 15%⟨4⟩ of training steps (RT-1 (15%)), and RT-1 at the beginning of training (RT-1 (Begin)).' is not on that page word for word
+pages 7-9: model RT-1 (Begin): page 7: 'RT-1 trained to convergence (RT-1⟨3⟩ (Converged)), RT-1 at 15%⟨4⟩ of training steps (RT-1 (15%)), and RT-1 at the beginning of training (RT-1 (Begin)).' is not on that page word for word
+pages 7-9: dataset Open X-Embodiment: page 9: 'RT-1-X, also trained on the same Open‑X‑Embodiment dataset.' is not on that page word for word
+pages 7-9: training RT-1-X on Open X-Embodiment: page 9: 'RT-1-X, also trained on the same Open‑X‑Embodiment dataset.' is not on that page word for word
+pages 7-9: result RT-1-X = 0.031: the number tagged ⟨1⟩ on page 7 is 512, not 0.031
+pages 7-9: result RT-1-X = 0.111: the number tagged ⟨2⟩ on page 7 is 500, not 0.111
+pages 7-9: result RT-1-X = 0.055: the number tagged ⟨3⟩ on page 7 is 1, not 0.055
+pages 7-9: result RT-1-X = 0.000: the number tagged ⟨4⟩ on page 7 is 15, not 0.000
+pages 7-9: result RT-1-X = 0.976: the number tagged ⟨5⟩ on page 7 is 4, not 0.976
+pages 7-9: result RT-1-X = 0.855: the number tagged ⟨6⟩ on page 7 is 6, not 0.855
+pages 7-9: result Octo-Base = 0.111: the number tagged ⟨14⟩ on page 8 is 0.143, not 0.111
+
+# notes
+pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+pages 22-22: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken

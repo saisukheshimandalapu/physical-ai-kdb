@@ -1,0 +1,1275 @@
+=== [1/30] 2406.09246  03:20
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 19-21: 1 models, 0 datasets, 2 training, 0 results
+  pages 28-30 ...
+    pages 10-12: the provider failed; trying again
+  dropped 4 facts that still failed their checks
+    pages 28-30: 4 models, 0 datasets, 1 training, 0 results
+  pages 31-33 ...
+    pages 31-33: the provider failed; trying again
+    pages 1-3: 3 models, 1 datasets, 1 training, 0 results
+  pages 34-36 ...
+    pages 25-27: 4 models, 1 datasets, 2 training, 0 results
+  pages 37-37 ...
+    pages 37-37: the provider failed; trying again
+  dropped 3 facts that still failed their checks
+    pages 4-6: 1 models, 3 datasets, 2 training, 0 results
+    pages 34-36: the provider failed; trying again
+    pages 34-36: the provider failed; trying again
+  dropped 41 facts that still failed their checks
+    pages 7-9: 3 models, 2 datasets, 3 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 10-12: 2 models, 2 datasets, 2 training, 12 results
+    pages 37-37: 3 models, 1 datasets, 3 training, 0 results
+    pages 31-33: 6 models, 3 datasets, 4 training, 0 results
+  dropped 17 facts that still failed their checks
+    pages 34-36: 2 models, 1 datasets, 3 training, 0 results
+29 models, 14 datasets, 23 training links, 12 results read; 39 rows written
+note training OpenVLA (fine‑tuned) on Franka‑Tabletop / DROID: no dataset row with that name and no collection method given; skipped
+note training Diffusion Policy on Franka‑Tabletop / DROID: no dataset row with that name and no collection method given; skipped
+note training OpenVLA on Franka‑Tabletop: no dataset row with that name and no collection method given; skipped
+note 67 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2406.09246.txt
+=== [2/30] 2112.03227  03:22
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-10 ...
+    pages 10-10: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 0 models, 2 datasets, 1 training, 0 results
+    pages 7-9: 2 models, 1 datasets, 0 training, 0 results
+2 models, 3 datasets, 1 training links, 0 results read; 5 rows written
+note training Multicontext Imitation Learning (MCIL) baseline on CALVIN play data: no dataset row with that name and no collection method given; skipped
+=== [3/30] 2212.06817  03:22
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 4-6: 1 models, 0 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 1-3: the provider failed; trying again
+    pages 19-21: 1 models, 1 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 28-30: the provider failed; trying again
+    pages 7-9: 3 models, 1 datasets, 0 training, 1 results
+  pages 31-31 ...
+    pages 31-31: 1 models, 0 datasets, 0 training, 0 results
+    pages 25-27: 1 models, 3 datasets, 3 training, 8 results
+  dropped 3 facts that still failed their checks
+    pages 1-3: 1 models, 0 datasets, 1 training, 0 results
+    pages 10-12: 0 models, 1 datasets, 1 training, 0 results
+    pages 13-15: 3 models, 2 datasets, 2 training, 26 results
+  dropped 1 facts that still failed their checks
+    pages 28-30: 0 models, 2 datasets, 0 training, 0 results
+11 models, 10 datasets, 8 training links, 35 results read; 58 rows written
+note training RT-1 on RT-1 kitchen demonstration dataset: no dataset row with that name and no collection method given; skipped
+note 4 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2212.06817.txt
+=== [4/30] 2304.13705  03:23
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+    pages 16-18: 1 models, 1 datasets, 1 training, 0 results
+    pages 13-15: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 2 models, 0 datasets, 1 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 7-9: 1 models, 1 datasets, 0 training, 7 results
+6 models, 3 datasets, 3 training links, 7 results read; 16 rows written
+note training ALOHA on human teleoperation data (RGB images, point clouds, joint poses): no dataset row with that name and no collection method given; skipped
+note 2 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2304.13705.txt
+=== [5/30] 2308.12952  03:24
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+    pages 10-12: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 13-15: 6 models, 2 datasets, 6 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 6 models, 1 datasets, 6 training, 0 results
+    pages 7-9: 0 models, 1 datasets, 2 training, 0 results
+12 models, 5 datasets, 14 training links, 0 results read; 24 rows written
+=== [6/30] 2303.04137  03:25
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+  pages 19-19 ...
+    pages 19-19: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 4 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  dropped 25 facts that still failed their checks
+    pages 10-12: 4 models, 0 datasets, 0 training, 0 results
+  dropped 3 facts that still failed their checks
+    pages 7-9: 3 models, 1 datasets, 1 training, 0 results
+12 models, 1 datasets, 1 training links, 0 results read; 8 rows written
+note 28 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2303.04137.txt
+=== [7/30] 2306.03310  03:25
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 25-27: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 28-30: 0 models, 0 datasets, 0 training, 0 results
+  pages 31-33 ...
+    pages 25-27: the provider failed; trying again
+    pages 31-33: 0 models, 0 datasets, 0 training, 0 results
+  pages 34-36 ...
+    pages 34-36: 0 models, 0 datasets, 0 training, 0 results
+  pages 37-39 ...
+    pages 25-27: the provider failed; trying again
+    pages 37-39: 6 models, 1 datasets, 3 training, 0 results
+  pages 40-42 ...
+    pages 40-42: 0 models, 0 datasets, 0 training, 0 results
+  pages 43-44 ...
+    pages 19-21: 3 models, 1 datasets, 1 training, 0 results
+    pages 43-44: the provider failed; trying again
+    pages 43-44: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 43-44: 0 models, 0 datasets, 0 training, 0 results
+  dropped 4 facts that still failed their checks
+    pages 7-9: 5 models, 0 datasets, 0 training, 18 results
+  dropped 3 facts that still failed their checks
+    pages 4-6: 3 models, 0 datasets, 2 training, 0 results
+    pages 16-18: 3 models, 0 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 25-27: 8 models, 0 datasets, 0 training, 1 results
+28 models, 2 datasets, 6 training links, 19 results read; 39 rows written
+note training RESNET‑RNN / RESNET‑T / VIT‑T on BERT (pretrained language model): no dataset row with that name and no collection method given; skipped
+note 8 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2306.03310.txt
+=== [8/30] 2310.08864  03:26
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+    pages 10-12: the provider failed; trying again
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 1-3: 3 models, 0 datasets, 2 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  dropped 12 facts that still failed their checks
+    pages 4-6: 2 models, 2 datasets, 0 training, 0 results
+5 models, 2 datasets, 2 training links, 0 results read; 9 rows written
+note dataset RT-1: the name already belongs to a paper or model row; skipped
+note 12 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2310.08864.txt
+error project.entity papers/https://data.aegean.ai/vla/sm14567/papers/2310.08864: the name M also names papers/https://data.aegean.ai/vla/sm14567/papers/2303.04137; one entity gets one row
+!!! 2310.08864 ended with exit 1; continuing
+=== [9/30] 2307.15818  03:27
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 4-6: 2 models, 0 datasets, 1 training, 0 results
+  pages 25-26 ...
+    pages 1-3: 2 models, 0 datasets, 0 training, 0 results
+    pages 25-26: 1 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 2 models, 0 datasets, 2 training, 0 results
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 19-21: 5 models, 3 datasets, 2 training, 0 results
+!!! 2307.15818 ended with exit 130; continuing
+=== [10/30] 2411.19650  03:34
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-20 ...
+    pages 19-20: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 2 models, 0 datasets, 1 training, 0 results
+    pages 1-3: 6 models, 1 datasets, 2 training, 7 results
+    pages 4-6: 0 models, 2 datasets, 0 training, 0 results
+    pages 7-9: 3 models, 2 datasets, 6 training, 0 results
+11 models, 5 datasets, 9 training links, 7 results read; 28 rows written
+=== [11/30] 2403.12945  03:35
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 4-6: 0 models, 1 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 16-18: the provider failed; trying again
+    pages 19-21: 0 models, 0 datasets, 1 training, 0 results
+  pages 25-26 ...
+    pages 25-26: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 2 models, 1 datasets, 0 training, 0 results
+    pages 7-9: 2 models, 0 datasets, 2 training, 0 results
+    pages 16-18: 2 models, 1 datasets, 2 training, 0 results
+6 models, 3 datasets, 5 training links, 0 results read; 8 rows written
+note model DROID: the name already belongs to a paper or dataset row; skipped
+note model DROID: the name already belongs to a paper or dataset row; skipped
+note training DROID on DROID: no dataset row with that name and no collection method given; skipped
+note training No Co‑training on in‑domain demonstrations: no dataset row with that name and no collection method given; skipped
+note training Diffusion Policy on in-domain demonstrations: no dataset row with that name and no collection method given; skipped
+note training DROID on DROID: no dataset row with that name and no collection method given; skipped
+=== [12/30] 2405.12213  03:36
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 1 models, 0 datasets, 1 training, 0 results
+  dropped 22 facts that still failed their checks
+    pages 7-9: 1 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+  dropped 5 facts that still failed their checks
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+    pages 16-17: no answer in 240s; trying again
+    pages 16-17: the provider failed; trying again
+    pages 16-17: the provider failed; trying again
+4 models, 1 datasets, 2 training links, 0 results read; 5 rows written
+note pages 16-17: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note 27 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2405.12213.txt
+=== [13/30] 2410.07864  03:40
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 4-6: 1 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 22-24: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: 4 models, 0 datasets, 2 training, 5 results
+  pages 28-28 ...
+    pages 22-24: the provider failed; trying again
+    pages 25-27: 0 models, 0 datasets, 0 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 19-21: 1 models, 4 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 2 datasets, 2 training, 0 results
+    pages 28-28: the provider failed; trying again
+  dropped 6 facts that still failed their checks
+    pages 7-9: 0 models, 0 datasets, 2 training, 0 results
+    pages 28-28: the provider failed; trying again
+    pages 28-28: the provider failed; trying again
+7 models, 6 datasets, 6 training links, 5 results read; 24 rows written
+note pages 22-24: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note pages 28-28: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training RDT-1B on Multi‑robot pre‑training data: no dataset row with that name and no collection method given; skipped
+note training RDT-1B on Target robot bimanual fine‑tuning dataset: no dataset row with that name and no collection method given; skipped
+note 8 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2410.07864.txt
+=== [14/30] 2412.14058  03:42
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 7-9: the provider failed; trying again
+    pages 16-18: 6 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 13-15: 10 models, 3 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: the provider failed; trying again
+    pages 4-6: 4 models, 3 datasets, 3 training, 2 results
+  pages 25-27 ...
+    pages 25-27: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 25-27: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+  dropped 1 facts that still failed their checks
+    pages 28-30: 6 models, 0 datasets, 1 training, 6 results
+  pages 31-33 ...
+    pages 7-9: 3 models, 2 datasets, 4 training, 3 results
+  pages 34-36 ...
+    pages 34-36: the provider failed; trying again
+  dropped 5 facts that still failed their checks
+    pages 10-12: 2 models, 0 datasets, 0 training, 13 results
+  pages 37-37 ...
+    pages 37-37: 0 models, 0 datasets, 0 training, 0 results
+    pages 25-27: 3 models, 2 datasets, 2 training, 0 results
+    pages 34-36: 0 models, 0 datasets, 0 training, 0 results
+    pages 31-33: 0 models, 0 datasets, 0 training, 28 results
+  dropped 30 facts that still failed their checks
+    pages 22-24: 5 models, 0 datasets, 1 training, 0 results
+    pages 19-21: 0 models, 2 datasets, 3 training, 0 results
+39 models, 12 datasets, 14 training links, 52 results read; 111 rows written
+note dataset RT1: the name already belongs to a paper or model row; skipped
+note training RoboVLM on target dataset (CALVIN / Real Robot Benchmark): no dataset row with that name and no collection method given; skipped
+note training RoboVLM on Open X-Embodiment then target dataset: no dataset row with that name and no collection method given; skipped
+note training Flamingo P.H. 3B on ABCD: no dataset row with that name and no collection method given; skipped
+note training RoboVLMs on real‑world dataset used in this paper: no dataset row with that name and no collection method given; skipped
+note 36 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2412.14058.txt
+=== [15/30] 2405.05941  03:45
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: 0 models, 1 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 21 results
+  pages 22-22 ...
+  dropped 2 facts that still failed their checks
+    pages 7-9: 5 models, 0 datasets, 1 training, 0 results
+    pages 1-3: 1 models, 1 datasets, 3 training, 0 results
+    pages 16-18: 1 models, 0 datasets, 0 training, 0 results
+    pages 22-22: 0 models, 0 datasets, 0 training, 17 results
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+7 models, 2 datasets, 4 training links, 38 results read; 10 rows written
+note pages 4-6: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training RT-1 on real data: no dataset row with that name and no collection method given; skipped
+note training RT-1-X on real data: no dataset row with that name and no collection method given; skipped
+note training Octo on real data: no dataset row with that name and no collection method given; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note result for SIMPLER: the name belongs to a paper or dataset row; skipped
+note 2 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2405.05941.txt
+=== [16/30] 2409.12514  03:46
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-8 ...
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 7-8: 7 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 2 models, 3 datasets, 5 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 4-6: 6 models, 1 datasets, 2 training, 0 results
+15 models, 4 datasets, 7 training links, 0 results read; 24 rows written
+note 2 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2409.12514.txt
+=== [17/30] 2412.10345  03:48
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 10-12: 7 models, 0 datasets, 1 training, 0 results
+    pages 16-18: 2 models, 1 datasets, 1 training, 2 results
+    pages 1-3: 2 models, 1 datasets, 1 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 19-21: 2 models, 1 datasets, 2 training, 10 results
+  dropped 9 facts that still failed their checks
+    pages 7-9: 1 models, 1 datasets, 1 training, 0 results
+  dropped 3 facts that still failed their checks
+    pages 4-6: 5 models, 3 datasets, 3 training, 16 results
+19 models, 7 datasets, 9 training links, 28 results read; 57 rows written
+note 13 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2412.10345.txt
+=== [18/30] 2410.24164  03:49
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 16-17: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-17: the provider failed; trying again
+    pages 7-9: 7 models, 1 datasets, 2 training, 0 results
+    pages 16-17: the provider failed; trying again
+    pages 10-12: 1 models, 3 datasets, 4 training, 0 results
+    pages 1-3: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+    pages 16-17: 2 models, 0 datasets, 0 training, 0 results
+11 models, 5 datasets, 7 training links, 0 results read; 18 rows written
+note pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training π 0 (fine‑tuned) on UR5e task‑specific data: no dataset row with that name and no collection method given; skipped
+note training π 0 on Fine‑tuning tasks (over 20): no dataset row with that name and no collection method given; skipped
+=== [19/30] 2503.22020  03:49
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-13 ...
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-13: 1 models, 3 datasets, 5 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 2 models, 2 datasets, 2 training, 0 results
+    pages 7-9: the provider failed; trying again
+  dropped 2 facts that still failed their checks
+    pages 4-6: 4 models, 4 datasets, 3 training, 6 results
+  dropped 3 facts that still failed their checks
+    pages 7-9: 2 models, 1 datasets, 1 training, 0 results
+9 models, 10 datasets, 11 training links, 6 results read; 27 rows written
+note training CoT-VLA-7B on task-specific robot demonstrations: no dataset row with that name and no collection method given; skipped
+note training CoT-VLA on Franka‑Tabletop: no dataset row with that name and no collection method given; skipped
+note training CoT-VLA on Franka-Tabletop: no dataset row with that name and no collection method given; skipped
+note 5 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2503.22020.txt
+=== [20/30] 2503.19757  03:51
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 16-17: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-17: the provider failed; trying again
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 1 models, 1 datasets, 2 training, 0 results
+    pages 7-9: 4 models, 2 datasets, 0 training, 0 results
+    pages 16-17: 3 models, 2 datasets, 3 training, 0 results
+    pages 4-6: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+9 models, 5 datasets, 5 training links, 0 results read; 14 rows written
+note pages 4-6: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training Dita on ManiSkill2: no dataset row with that name and no collection method given; skipped
+=== [21/30] 2501.09747  03:52
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 16-18: 2 models, 3 datasets, 2 training, 0 results
+  pages 19-19 ...
+    pages 10-12: 3 models, 3 datasets, 3 training, 0 results
+    pages 19-19: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 0 datasets, 1 training, 0 results
+    pages 4-6: 1 models, 0 datasets, 0 training, 0 results
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+7 models, 6 datasets, 6 training links, 0 results read; 14 rows written
+note pages 13-15: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training FAST+ tokenizer on unspecified: no dataset row with that name and no collection method given; skipped
+note training FAST on π 0: no dataset row with that name and no collection method given; skipped
+=== [22/30] 2503.14734  03:53
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: 2 models, 1 datasets, 1 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 4-6: 2 models, 3 datasets, 3 training, 0 results
+  pages 22-24 ...
+    pages 7-9: 1 models, 3 datasets, 3 training, 0 results
+  pages 25-27 ...
+  dropped 2 facts that still failed their checks
+    pages 13-15: 3 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 28-30: the provider failed; trying again
+    pages 28-30: the provider failed; trying again
+    pages 25-27: 0 models, 1 datasets, 1 training, 0 results
+  pages 31-33 ...
+    pages 22-24: 3 models, 1 datasets, 2 training, 0 results
+  pages 34-36 ...
+    pages 34-36: the provider failed; trying again
+    pages 31-33: 1 models, 1 datasets, 0 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 16-18: 3 models, 4 datasets, 2 training, 0 results
+    pages 34-36: the provider failed; trying again
+    pages 10-12: 1 models, 2 datasets, 1 training, 0 results
+    pages 28-30: the provider failed; trying again
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 34-36: 3 models, 0 datasets, 0 training, 0 results
+19 models, 16 datasets, 13 training links, 0 results read; 36 rows written
+note pages 28-30: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training GR00T N1 on real and synthetic robot datasets, human video datasets: no dataset row with that name and no collection method given; skipped
+note training GR00T N1 on embodiment‑specific datasets: no dataset row with that name and no collection method given; skipped
+note training GR00T N1 on human‑collected trajectories, real‑world benchmark: no dataset row with that name and no collection method given; skipped
+note training GR00T N1 on Eagle-2 pretraining data (vision‑language): no dataset row with that name and no collection method given; skipped
+note 5 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2503.14734.txt
+=== [23/30] 2504.19854  03:54
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-16 ...
+    pages 16-16: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: 4 models, 2 datasets, 1 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 13-15: 2 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 8 models, 1 datasets, 2 training, 24 results
+  dropped 1 facts that still failed their checks
+    pages 4-6: 2 models, 2 datasets, 3 training, 0 results
+    pages 10-12: 4 models, 0 datasets, 1 training, 0 results
+20 models, 6 datasets, 8 training links, 24 results read; 46 rows written
+note 1 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2504.19854.txt
+=== [24/30] 2502.19645  03:55
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: 2 models, 3 datasets, 0 training, 8 results
+  pages 19-21 ...
+  dropped 1 facts that still failed their checks
+    pages 4-6: 2 models, 1 datasets, 0 training, 0 results
+  pages 22-24 ...
+  dropped 1 facts that still failed their checks
+    pages 16-18: 4 models, 3 datasets, 5 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 7-9: 7 models, 2 datasets, 4 training, 0 results
+    pages 19-21: 1 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 2 models, 0 datasets, 0 training, 0 results
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+18 models, 9 datasets, 9 training links, 8 results read; 23 rows written
+note pages 10-12: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note dataset ALOHA: the name already belongs to a paper or model row; skipped
+note dataset ALOHA: the name already belongs to a paper or model row; skipped
+note training OpenVLA-OFT+ on ALOHA robot demonstrations: no dataset row with that name and no collection method given; skipped
+note training RDT-1B on ALOHA robot demonstrations: no dataset row with that name and no collection method given; skipped
+note training π 0 on ALOHA robot demonstrations: no dataset row with that name and no collection method given; skipped
+note training OpenVLA-OFT+ on ALOHA: no dataset row with that name and no collection method given; skipped
+note training ACT on ALOHA: no dataset row with that name and no collection method given; skipped
+note training Diffusion Policy on ALOHA: no dataset row with that name and no collection method given; skipped
+note training RDT-1B on ALOHA: no dataset row with that name and no collection method given; skipped
+note 4 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2502.19645.txt
+=== [25/30] 2505.19789  03:56
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 1 models, 0 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 1 training, 17 results
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 2 models, 2 datasets, 3 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 7-9: 2 models, 1 datasets, 1 training, 0 results
+5 models, 3 datasets, 6 training links, 17 results read; 30 rows written
+note training OpenVLA on pick‑and‑place task (RL interaction): no dataset row with that name and no collection method given; skipped
+note training OpenVLA-OFT on simulation environment (LIBERO-like): no dataset row with that name and no collection method given; skipped
+note training RL fine-tuning on unspecified simulation dataset: no dataset row with that name and no collection method given; skipped
+note 1 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2505.19789.txt
+=== [26/30] 2509.09674  03:58
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 7-9: 1 models, 3 datasets, 1 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 13-15: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 16-18: 2 models, 0 datasets, 4 training, 0 results
+    pages 22-24: the provider failed; trying again
+    pages 22-24: 1 models, 0 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 4-6: 2 models, 2 datasets, 1 training, 0 results
+    pages 10-12: 9 models, 3 datasets, 2 training, 23 results
+    pages 13-15: 3 models, 1 datasets, 0 training, 12 results
+18 models, 9 datasets, 8 training links, 35 results read; 57 rows written
+note pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training SimpleVLA-RL on unspecified: no dataset row with that name and no collection method given; skipped
+note training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped
+note training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped
+note training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped
+note 1 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2509.09674.txt
+=== [27/30] 2506.01844  03:59
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 19-21: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 19-21: the provider failed; trying again
+  dropped 1 facts that still failed their checks
+    pages 13-15: 1 models, 0 datasets, 1 training, 2 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+    pages 7-9: 1 models, 3 datasets, 1 training, 0 results
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 2 models, 1 datasets, 1 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 1-3: 1 models, 0 datasets, 1 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 10-12: 3 models, 0 datasets, 0 training, 0 results
+8 models, 4 datasets, 4 training links, 2 results read; 13 rows written
+note training SmolVLA on community‑collected datasets: no dataset row with that name and no collection method given; skipped
+note training SmolVLA on Multiple (MetaWorld, LIBERO, SO-100/101 datasets): no dataset row with that name and no collection method given; skipped
+note 4 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2506.01844.txt
+=== [28/30] 2501.15830  04:00
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: 1 models, 0 datasets, 0 training, 0 results
+  pages 19-20 ...
+    pages 19-20: the provider failed; trying again
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+    pages 19-20: the provider failed; trying again
+    pages 19-20: the provider failed; trying again
+    pages 13-15: 0 models, 9 datasets, 1 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 7-9: 5 models, 3 datasets, 2 training, 4 results
+  dropped 2 facts that still failed their checks
+    pages 16-18: 3 models, 3 datasets, 3 training, 0 results
+  dropped 26 facts that still failed their checks
+    pages 4-6: 1 models, 0 datasets, 0 training, 0 results
+    pages 19-20: 1 models, 0 datasets, 0 training, 5 results
+12 models, 15 datasets, 6 training links, 9 results read; 36 rows written
+note dataset BC-Z: the name already belongs to a paper or model row; skipped
+note training SpatialVLA on Bridge, Fractal, Droid, BC-Z, Kuka, RH20T, Stanford Hydra, Language Table, Taco Play, ...: no dataset row with that name and no collection method given; skipped
+note 29 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2501.15830.txt
+=== [29/30] 2505.06111  04:02
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: the provider failed; trying again
+    pages 1-3: 2 models, 0 datasets, 0 training, 2 results
+  dropped 2 facts that still failed their checks
+    pages 7-9: 3 models, 1 datasets, 1 training, 1 results
+  dropped 1 facts that still failed their checks
+    pages 10-12: 1 models, 0 datasets, 0 training, 24 results
+    pages 4-6: 7 models, 3 datasets, 4 training, 24 results
+    pages 16-18: no answer in 240s; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+13 models, 4 datasets, 5 training links, 51 results read; 79 rows written
+note training UniVLA on Real‑world robot trajectories: no dataset row with that name and no collection method given; skipped
+note 3 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2505.06111.txt
+=== [30/30] 2504.16054  04:06
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 7-9: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 10-12: 2 models, 3 datasets, 4 training, 0 results
+  pages 19-19 ...
+    pages 1-3: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 19-19: 1 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 1 models, 3 datasets, 4 training, 0 results
+    pages 7-9: 2 models, 3 datasets, 3 training, 0 results
+6 models, 9 datasets, 11 training links, 0 results read; 22 rows written
+note pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training π 0-FAST+Flow on robot action data: no dataset row with that name and no collection method given; skipped
+=== [1/30] 2406.09246  04:11
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 19-21: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 19-21: the provider failed; trying again
+  dropped 3 facts that still failed their checks
+    pages 1-3: 1 models, 1 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 22-24: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+  dropped 2 facts that still failed their checks
+    pages 7-9: 5 models, 3 datasets, 4 training, 0 results
+  pages 25-27 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 28-30: the provider failed; trying again
+  dropped 13 facts that still failed their checks
+    pages 4-6: 2 models, 0 datasets, 0 training, 0 results
+  pages 31-33 ...
+    pages 31-33: the provider failed; trying again
+  dropped 3 facts that still failed their checks
+    pages 19-21: 0 models, 0 datasets, 1 training, 0 results
+  pages 34-36 ...
+    pages 10-12: 2 models, 1 datasets, 1 training, 0 results
+  pages 37-37 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 37-37: the provider failed; trying again
+    pages 28-30: 4 models, 0 datasets, 0 training, 0 results
+  dropped 12 facts that still failed their checks
+    pages 25-27: 4 models, 1 datasets, 0 training, 0 results
+    pages 37-37: the provider failed; trying again
+    pages 31-33: 3 models, 2 datasets, 1 training, 0 results
+    pages 34-36: 5 models, 5 datasets, 7 training, 0 results
+    pages 37-37: 3 models, 0 datasets, 3 training, 2 results
+29 models, 13 datasets, 18 training links, 2 results read; 32 rows written
+note training OpenVLA on Franka-Tabletop and Franka-DROID demonstration sets: no dataset row with that name and no collection method given; skipped
+note 33 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2406.09246.txt
+=== [2/30] 2112.03227  04:13
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-10 ...
+    pages 7-9: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-10: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 1 models, 1 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 1 datasets, 0 training, 0 results
+  dropped 8 facts that still failed their checks
+    pages 7-9: 2 models, 1 datasets, 1 training, 0 results
+4 models, 3 datasets, 1 training links, 0 results read; 4 rows written
+note 8 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2112.03227.txt
+=== [3/30] 2212.06817  04:14
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 7-9: 4 models, 1 datasets, 4 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 19-21: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: the provider failed; trying again
+  dropped 2 facts that still failed their checks
+    pages 1-3: 2 models, 1 datasets, 1 training, 0 results
+  pages 25-27 ...
+    pages 25-27: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 25-27: the provider failed; trying again
+    pages 25-27: the provider failed; trying again
+    pages 19-21: 1 models, 2 datasets, 2 training, 0 results
+  pages 28-30 ...
+    pages 22-24: the provider failed; trying again
+    pages 10-12: 0 models, 4 datasets, 3 training, 16 results
+  pages 31-31 ...
+  dropped 9 facts that still failed their checks
+    pages 13-15: 1 models, 3 datasets, 2 training, 0 results
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+    pages 28-30: 11 models, 2 datasets, 2 training, 0 results
+    pages 31-31: the provider failed; trying again
+    pages 31-31: 1 models, 0 datasets, 1 training, 0 results
+21 models, 14 datasets, 16 training links, 16 results read; 41 rows written
+note pages 25-27: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note pages 22-24: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training RT-1 on Kuka QT-Opt bin‑picking dataset + Everyday Robots mobile manipulator dataset: no dataset row with that name and no collection method given; skipped
+note training RT-1 on ImageNet: no dataset row with that name and no collection method given; skipped
+note 11 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2212.06817.txt
+=== [4/30] 2304.13705  04:16
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 16-18: 3 models, 0 datasets, 0 training, 0 results
+  dropped 5 facts that still failed their checks
+    pages 13-15: 1 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+    pages 1-3: 1 models, 2 datasets, 1 training, 0 results
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 5 models, 0 datasets, 0 training, 0 results
+11 models, 3 datasets, 2 training links, 0 results read; 13 rows written
+note 5 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2304.13705.txt
+=== [5/30] 2308.12952  04:17
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+    pages 13-15: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+  dropped 5 facts that still failed their checks
+    pages 13-15: 5 models, 1 datasets, 4 training, 0 results
+    pages 4-6: 6 models, 2 datasets, 0 training, 0 results
+    pages 10-12: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+11 models, 4 datasets, 4 training links, 0 results read; 8 rows written
+note pages 7-9: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note 5 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2308.12952.txt
+=== [6/30] 2303.04137  04:19
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+  pages 19-19 ...
+    pages 19-19: the provider failed; trying again
+    pages 16-18: 2 models, 3 datasets, 0 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 7-9: 2 models, 1 datasets, 1 training, 4 results
+    pages 19-19: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 4 models, 0 datasets, 1 training, 0 results
+    pages 13-15: 1 models, 0 datasets, 0 training, 0 results
+  dropped 15 facts that still failed their checks
+    pages 10-12: 4 models, 0 datasets, 0 training, 0 results
+14 models, 4 datasets, 2 training links, 4 results read; 13 rows written
+note training Diffusion Policy on unspecified: no dataset row with that name and no collection method given; skipped
+note training Diffusion Policy on robomimic square (ph) task: no dataset row with that name and no collection method given; skipped
+note 16 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2303.04137.txt
+=== [7/30] 2306.03310  04:20
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 16-18: 4 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 10-12: 0 models, 2 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 19-21: the provider failed; trying again
+    pages 28-30: 4 models, 0 datasets, 0 training, 0 results
+  pages 31-33 ...
+    pages 31-33: the provider failed; trying again
+    pages 4-6: 3 models, 1 datasets, 3 training, 0 results
+  pages 34-36 ...
+    pages 25-27: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 34-36: 0 models, 0 datasets, 0 training, 0 results
+  pages 37-39 ...
+    pages 37-39: the provider failed; trying again
+    pages 7-9: 0 models, 1 datasets, 1 training, 10 results
+  pages 40-42 ...
+    pages 40-42: the provider failed; trying again
+    pages 31-33: 3 models, 0 datasets, 0 training, 0 results
+  pages 43-44 ...
+    pages 43-44: the provider failed; trying again
+    pages 37-39: the provider failed; trying again
+    pages 43-44: the provider failed; trying again
+    pages 19-21: 3 models, 1 datasets, 3 training, 0 results
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 40-42: 6 models, 0 datasets, 0 training, 0 results
+    pages 37-39: the provider failed; trying again
+    pages 25-27: 0 models, 0 datasets, 0 training, 0 results
+    pages 43-44: the provider failed; trying again
+    pages 43-44: 1 models, 0 datasets, 0 training, 0 results
+24 models, 6 datasets, 7 training links, 10 results read; 22 rows written
+note pages 37-39: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training RESNET-RNN on LIBERO-90: no dataset row with that name and no collection method given; skipped
+=== [8/30] 2310.08864  04:21
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 4-6: 1 models, 1 datasets, 0 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+1 models, 2 datasets, 0 training links, 0 results read; 4 rows written
+note 4 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2310.08864.txt
+=== [9/30] 2307.15818  04:21
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 19-21: 7 models, 3 datasets, 3 training, 0 results
+  pages 25-26 ...
+    pages 22-24: the provider failed; trying again
+    pages 25-26: the provider failed; trying again
+    pages 22-24: the provider failed; trying again
+    pages 25-26: the provider failed; trying again
+  dropped 1 facts that still failed their checks
+    pages 10-12: 2 models, 0 datasets, 1 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 1-3: 0 models, 0 datasets, 1 training, 0 results
+    pages 25-26: the provider failed; trying again
+  dropped 3 facts that still failed their checks
+    pages 4-6: 2 models, 0 datasets, 1 training, 0 results
+    pages 7-9: 6 models, 3 datasets, 3 training, 0 results
+    pages 22-24: 7 models, 0 datasets, 1 training, 10 results
+    pages 25-26: 0 models, 0 datasets, 0 training, 0 results
+24 models, 6 datasets, 10 training links, 10 results read; 33 rows written
+note training RT-2-PaLI-X on Robotics data: no dataset row with that name and no collection method given; skipped
+note training RT-2-PaLI-X on Web scale data (Chen et al., 2023a; Driess et al., 2023) + Brohan et al. (2022) robot demonstration data: no dataset row with that name and no collection method given; skipped
+note training RT-2-PaLM-E on Web scale data (Chen et al., 2023a; Driess et al., 2023) + Brohan et al. (2022) robot demonstration data: no dataset row with that name and no collection method given; skipped
+note training RT-2-PaLI-X on Web‑scale vision‑language data and robot trajectory data: no dataset row with that name and no collection method given; skipped
+note training RT-2-PaLI-X on web-scale vision-language datasets: no dataset row with that name and no collection method given; skipped
+note 5 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2307.15818.txt
+=== [10/30] 2411.19650  04:22
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-20 ...
+    pages 19-20: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: the provider failed; trying again
+    pages 16-18: 3 models, 3 datasets, 0 training, 0 results
+    pages 7-9: 3 models, 2 datasets, 2 training, 0 results
+    pages 13-15: 5 models, 3 datasets, 3 training, 0 results
+    pages 1-3: 1 models, 2 datasets, 2 training, 0 results
+  dropped 86 facts that still failed their checks
+    pages 4-6: 7 models, 1 datasets, 2 training, 0 results
+19 models, 11 datasets, 9 training links, 0 results read; 20 rows written
+note training CogACT on Fine-tuning demonstrations: no dataset row with that name and no collection method given; skipped
+note training Prismatic on Prismatic pretraining data: no dataset row with that name and no collection method given; skipped
+note training CogACT on Realman robot data, Franka robot data: no dataset row with that name and no collection method given; skipped
+note 86 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2411.19650.txt
+=== [11/30] 2403.12945  04:24
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 4-6: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: the provider failed; trying again
+    pages 7-9: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 25-26 ...
+    pages 25-26: 0 models, 0 datasets, 0 training, 0 results
+    pages 22-24: the provider failed; trying again
+    pages 16-18: 3 models, 1 datasets, 1 training, 0 results
+  dropped 1 facts that still failed their checks
+    pages 19-21: 2 models, 1 datasets, 2 training, 0 results
+    pages 22-24: the provider failed; trying again
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+  dropped 7 facts that still failed their checks
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+5 models, 3 datasets, 3 training links, 0 results read; 7 rows written
+note pages 22-24: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note model DROID: the name already belongs to a paper or dataset row; skipped
+note training DROID on DROID: no dataset row with that name and no collection method given; skipped
+note 8 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2403.12945.txt
+=== [12/30] 2405.12213  04:25
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 13-15: the provider failed; trying again
+    pages 16-17: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: the provider failed; trying again
+    pages 16-17: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 1-3: 1 models, 1 datasets, 2 training, 0 results
+    pages 13-15: the provider failed; trying again
+    pages 16-17: the provider failed; trying again
+  dropped 2 facts that still failed their checks
+    pages 7-9: 1 models, 2 datasets, 1 training, 0 results
+  dropped 2 facts that still failed their checks
+    pages 4-6: 2 models, 1 datasets, 0 training, 0 results
+  dropped 8 facts that still failed their checks
+    pages 13-15: 0 models, 0 datasets, 1 training, 0 results
+4 models, 4 datasets, 4 training links, 0 results read; 6 rows written
+note pages 16-17: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note training Octo on unspecified in‑domain data: no dataset row with that name and no collection method given; skipped
+note training Octo on Domain-specific demonstration set (100 demonstrations per domain): no dataset row with that name and no collection method given; skipped
+note training Octo on Open X‑Embodiment mixture (including the listed datasets): no dataset row with that name and no collection method given; skipped
+note 12 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2405.12213.txt
+=== [15/30] 2405.05941  04:26
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 13-15: the provider failed; trying again
+    pages 16-18: the provider failed; trying again
+    pages 4-6: the provider failed; trying again
+    pages 10-12: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-22 ...
+    pages 4-6: 0 models, 0 datasets, 0 training, 0 results
+    pages 22-22: the provider failed; trying again
+    pages 22-22: the provider failed; trying again
+    pages 1-3: the provider failed; trying again
+    pages 22-22: the provider failed; trying again
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 21 results
+  dropped 12 facts that still failed their checks
+    pages 7-9: 4 models, 2 datasets, 0 training, 11 results
+4 models, 2 datasets, 0 training links, 32 results read; 39 rows written
+note pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note pages 22-22: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+note 12 facts dropped; reasons in /Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/ingest-logs/2405.05941.txt

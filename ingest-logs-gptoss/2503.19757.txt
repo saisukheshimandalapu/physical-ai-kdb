@@ -1,0 +1,5 @@
+# dropped after every retry
+
+# notes
+pages 4-6: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training Dita on ManiSkill2: no dataset row with that name and no collection method given; skipped

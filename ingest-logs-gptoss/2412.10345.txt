@@ -1,0 +1,16 @@
+# dropped after every retry
+pages 19-21: dataset LIBERO: page 21: 'In particular, we take the four suites from LIBERO: LIBERO-long , LIBERO-Spatial , LIBERO-Object , LIBERO-Goal in LIBERO, each with 10⟨21⟩ tasks and 50⟨22⟩ human teleoperated demonstrations per task.' is not on that page word for word
+pages 7-9: result TraceVLA = 8: suite '' is not a word from the benchmark list
+pages 7-9: result OpenVLA = 9: suite '' is not a word from the benchmark list
+pages 7-9: result TraceVLA = 4: suite '' is not a word from the benchmark list
+pages 7-9: result OpenVLA = 10: suite '' is not a word from the benchmark list
+pages 7-9: result TraceVLA = 47.7: suite '' is not a word from the benchmark list
+pages 7-9: result TraceVLA = 47.5: suite '' is not a word from the benchmark list
+pages 7-9: result TraceVLA = 3.2: suite '' is not a word from the benchmark list
+pages 7-9: result TraceVLA = 35: suite '' is not a word from the benchmark list
+pages 7-9: result OpenVLA = 3: suite '' is not a word from the benchmark list
+pages 4-6: model OpenVLA: page 5: 'OpenVLA (Kim et al., 2024): A 7B VLA model trained on the Open‑X‑Embodiment Dataset.' is not on that page word for word
+pages 4-6: dataset Open X‑Embodiment: page 5: 'OpenVLA (Kim et al., 2024): A 7B VLA model trained on the Open‑X‑Embodiment Dataset.' is not on that page word for word
+pages 4-6: training OpenVLA on Open X‑Embodiment: page 5: 'OpenVLA (Kim et al., 2024): A 7B VLA model trained on the Open‑X‑Embodiment Dataset.' is not on that page word for word
+
+# notes

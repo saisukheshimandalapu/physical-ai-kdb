@@ -1,0 +1,13 @@
+# dropped after every retry
+pages 10-12: model Baseline: page 10: 'Performance comparison on various emergent skill evaluations between RT-2 and two baselines.' is not on that page word for word
+pages 1-3: model RT-2: page 1: 'We refer to this category of models as vision-language-action models (VLA) and instantiate an example of such model, which we call RT-2.' is not on that page word for word
+pages 4-6: model RT-2-PaLI-X: page 5: 'We adapt two previously proposed VLMs to act as VLA models: PaLI‑X (Chen et al., 2023a) and PaLM‑E (Driess et al., 2023). We will refer to vision‑language‑action versions of these models as RT‑2‑PaLI‑X and RT‑2‑PaLM‑E.' is not on that page word for word
+pages 4-6: model RT-2-PaLM-E: page 5: 'We adapt two previously proposed VLMs to act as VLA models: PaLI‑X (Chen et al., 2023a) and PaLM‑E (Driess et al., 2023). We will refer to vision‑language‑action versions of these models as RT‑2‑PaLI‑X and RT‑2‑PaLM‑E.' is not on that page word for word
+pages 4-6: training RT-2-PaLI-X on Robot data: page 6: 'We convert our robot data to be suitable for VLM model fine‑tuning, where our inputs include robot camera image and textual task description (using standard VQA format “Q: what action should the robot take to [task instruction]? A:”).' is not on that page word for word
+
+# notes
+training RT-2-PaLI-X on Robotics data: no dataset row with that name and no collection method given; skipped
+training RT-2-PaLI-X on Web scale data (Chen et al., 2023a; Driess et al., 2023) + Brohan et al. (2022) robot demonstration data: no dataset row with that name and no collection method given; skipped
+training RT-2-PaLM-E on Web scale data (Chen et al., 2023a; Driess et al., 2023) + Brohan et al. (2022) robot demonstration data: no dataset row with that name and no collection method given; skipped
+training RT-2-PaLI-X on Web‑scale vision‑language data and robot trajectory data: no dataset row with that name and no collection method given; skipped
+training RT-2-PaLI-X on web-scale vision-language datasets: no dataset row with that name and no collection method given; skipped

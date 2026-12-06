@@ -1,0 +1,13 @@
+# dropped after every retry
+pages 13-15: dataset post-training dataset: page 14: 'To build a high-quality post-training dataset, we let human operators collect task-specific data for durations ranging from 15⟨5⟩ minutes to 3⟨6⟩ hours, depending on task complexity.' is not on that page word for word
+pages 13-15: training GR00T-N1-2B on post-training dataset: page 14: 'By default we use a global batch size of 1024⟨8⟩ and train for 60k steps.' is not on that page word for word
+pages 16-18: dataset RoboCasa: page 16: 'In the RoboCasa simulation, we show using neural trajectories for post‑training across 3⟨1⟩ data regimes (30, 100, and 300⟨2⟩ per task).' is not on that page word for word
+pages 16-18: training GR00T N1 on RoboCasa, real‑world demonstrations, neural‑generated video dataset: page 17: 'We fine‑tune our VLM together with a flow‑matching action generation model with action chunking.' is not on that page word for word
+pages 34-36: dataset Open X-Embodiment: collection [] has no word from the collection list
+
+# notes
+pages 28-30: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training GR00T N1 on real and synthetic robot datasets, human video datasets: no dataset row with that name and no collection method given; skipped
+training GR00T N1 on embodiment‑specific datasets: no dataset row with that name and no collection method given; skipped
+training GR00T N1 on human‑collected trajectories, real‑world benchmark: no dataset row with that name and no collection method given; skipped
+training GR00T N1 on Eagle-2 pretraining data (vision‑language): no dataset row with that name and no collection method given; skipped

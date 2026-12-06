@@ -1,0 +1,44 @@
+# dropped after every retry
+pages 28-30: dataset CALVIN: collection [] has no word from the collection list
+pages 10-12: result PaliGemma‑based VLA = 0.910: the number tagged ⟨1⟩ on page 10 is 1, not 0.910
+pages 10-12: result PaliGemma‑based VLA = 0.812: the number tagged ⟨2⟩ on page 10 is 2, not 0.812
+pages 10-12: result PaliGemma‑based VLA = 0.730: the number tagged ⟨3⟩ on page 10 is 3, not 0.730
+pages 10-12: result PaliGemma‑based VLA = 0.652: the number tagged ⟨4⟩ on page 10 is 4, not 0.652
+pages 10-12: result PaliGemma‑based VLA = 0.573: the number tagged ⟨5⟩ on page 10 is 5, not 0.573
+pages 22-24: result Flamingo P.H. 3B = 0.120: the number tagged ⟨1⟩ on page 22 is 1, not 0.120
+pages 22-24: result Flamingo P.H. 3B = 0.007: the number tagged ⟨2⟩ on page 22 is 2, not 0.007
+pages 22-24: result Flamingo P.H. 3B = 0.000: the number tagged ⟨3⟩ on page 22 is 3, not 0.000
+pages 22-24: result Flamingo P.H. 3B = 0.000: the number tagged ⟨4⟩ on page 22 is 4, not 0.000
+pages 22-24: result Flamingo P.H. 3B = 0.000: the number tagged ⟨5⟩ on page 22 is 5, not 0.000
+pages 22-24: result Flamingo P.H. 3B = 0.13: the number tagged ⟨6⟩ on page 22 is 0.120, not 0.13
+pages 22-24: result Flamingo P.H. 4B = 0.448: the number tagged ⟨1⟩ on page 22 is 1, not 0.448
+pages 22-24: result Flamingo P.H. 4B = 0.084: the number tagged ⟨2⟩ on page 22 is 2, not 0.084
+pages 22-24: result Flamingo P.H. 4B = 0.014: the number tagged ⟨3⟩ on page 22 is 3, not 0.014
+pages 22-24: result Flamingo P.H. 4B = 0.003: the number tagged ⟨4⟩ on page 22 is 4, not 0.003
+pages 22-24: result Flamingo P.H. 4B = 0.001: the number tagged ⟨5⟩ on page 22 is 5, not 0.001
+pages 22-24: result Flamingo P.H. 4B = 0.55: the number tagged ⟨6⟩ on page 22 is 0.120, not 0.55
+pages 22-24: result Flamingo P.H. 9B = 0.955: the number tagged ⟨1⟩ on page 22 is 1, not 0.955
+pages 22-24: result Flamingo P.H. 9B = 0.879: the number tagged ⟨2⟩ on page 22 is 2, not 0.879
+pages 22-24: result Flamingo P.H. 9B = 0.784: the number tagged ⟨3⟩ on page 22 is 3, not 0.784
+pages 22-24: result Flamingo P.H. 9B = 0.714: the number tagged ⟨4⟩ on page 22 is 4, not 0.714
+pages 22-24: result Flamingo P.H. 9B = 0.634: the number tagged ⟨5⟩ on page 22 is 5, not 0.634
+pages 22-24: result Flamingo P.H. 9B = 3.97: the number tagged ⟨6⟩ on page 22 is 0.120, not 3.97
+pages 22-24: result KosMos Inter. = 0.987: the number tagged ⟨1⟩ on page 22 is 1, not 0.987
+pages 22-24: result KosMos Inter. = 0.915: the number tagged ⟨2⟩ on page 22 is 2, not 0.915
+pages 22-24: result KosMos Inter. = 0.824: the number tagged ⟨3⟩ on page 22 is 3, not 0.824
+pages 22-24: result KosMos Inter. = 0.737: the number tagged ⟨4⟩ on page 22 is 4, not 0.737
+pages 22-24: result KosMos Inter. = 0.660: the number tagged ⟨5⟩ on page 22 is 5, not 0.660
+pages 22-24: result KosMos Inter. = 4.12: the number tagged ⟨6⟩ on page 22 is 0.120, not 4.12
+pages 22-24: result KosMos P.H. = 0.967: the number tagged ⟨1⟩ on page 22 is 1, not 0.967
+pages 22-24: result KosMos P.H. = 0.930: the number tagged ⟨2⟩ on page 22 is 2, not 0.930
+pages 22-24: result KosMos P.H. = 0.899: the number tagged ⟨3⟩ on page 22 is 3, not 0.899
+pages 22-24: result KosMos P.H. = 0.865: the number tagged ⟨4⟩ on page 22 is 4, not 0.865
+pages 22-24: result KosMos P.H. = 0.826: the number tagged ⟨5⟩ on page 22 is 5, not 0.826
+pages 22-24: result KosMos P.H. = 4.49: the number tagged ⟨6⟩ on page 22 is 0.120, not 4.49
+
+# notes
+dataset RT1: the name already belongs to a paper or model row; skipped
+training RoboVLM on target dataset (CALVIN / Real Robot Benchmark): no dataset row with that name and no collection method given; skipped
+training RoboVLM on Open X-Embodiment then target dataset: no dataset row with that name and no collection method given; skipped
+training Flamingo P.H. 3B on ABCD: no dataset row with that name and no collection method given; skipped
+training RoboVLMs on real‑world dataset used in this paper: no dataset row with that name and no collection method given; skipped

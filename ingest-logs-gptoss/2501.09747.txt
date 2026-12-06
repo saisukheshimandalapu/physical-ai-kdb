@@ -1,0 +1,6 @@
+# dropped after every retry
+
+# notes
+pages 13-15: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training FAST+ tokenizer on unspecified: no dataset row with that name and no collection method given; skipped
+training FAST on π 0: no dataset row with that name and no collection method given; skipped

@@ -1,0 +1,4 @@
+# dropped after every retry
+
+# notes
+training OpenVLA on over 970k real-world robot demonstrations: no dataset row with that name and no collection method given; skipped

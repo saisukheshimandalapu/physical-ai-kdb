@@ -1,0 +1,5 @@
+# dropped after every retry
+
+# notes
+pages 37-39: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training RESNET-RNN on LIBERO-90: no dataset row with that name and no collection method given; skipped

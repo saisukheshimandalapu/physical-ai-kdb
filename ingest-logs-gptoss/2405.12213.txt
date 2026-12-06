@@ -1,0 +1,19 @@
+# dropped after every retry
+pages 7-9: model Octo‑Small: page 7: 'Octo‑Small (Ours) | 83%⟨22⟩' is not on that page word for word
+pages 7-9: training Octo on Open X-Embodiment: page 7: 'Octo is trained on the most diverse cross-embodiment dataset to date, a mix of 25 datasets that we manually curated from the Open X-Embodiment dataset.' is not on that page word for word
+pages 4-6: training Octo on Open X‑Embodiment: page 4: 'We train Octo on a mixture of 25 datasets from the Open X‑Embodiment dataset.' is not on that page word for word
+pages 4-6: training Octo‑Base on target‑domain demonstration set (≈100 trajectories): page 5: 'we finetune for 50k steps using a cosine decay learning rate schedule with linear warmup.' is not on that page word for word
+pages 13-15: dataset Fractal: collection [] has no word from the collection list
+pages 13-15: dataset Kuka: collection [] has no word from the collection list
+pages 13-15: dataset BridgeData V2: collection [] has no word from the collection list
+pages 13-15: dataset BC-Z: collection [] has no word from the collection list
+pages 13-15: dataset Stanford Hydra Dataset: collection [] has no word from the collection list
+pages 13-15: dataset Language Table: collection [] has no word from the collection list
+pages 13-15: dataset Taco Play: collection [] has no word from the collection list
+pages 13-15: dataset Furniture Bench Dataset: collection [] has no word from the collection list
+
+# notes
+pages 16-17: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training Octo on unspecified in‑domain data: no dataset row with that name and no collection method given; skipped
+training Octo on Domain-specific demonstration set (100 demonstrations per domain): no dataset row with that name and no collection method given; skipped
+training Octo on Open X‑Embodiment mixture (including the listed datasets): no dataset row with that name and no collection method given; skipped

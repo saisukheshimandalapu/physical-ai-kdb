@@ -1,0 +1,8 @@
+# dropped after every retry
+
+# notes
+training π 0.5 on robot action prediction data mixture: no dataset row with that name and no collection method given; skipped
+training π 0.5 on MM and ME robot data: no dataset row with that name and no collection method given; skipped
+training π 0.5 on web data (WD): no dataset row with that name and no collection method given; skipped
+training π 0.5 on HL data: no dataset row with that name and no collection method given; skipped
+training π 0.5 on web data: no dataset row with that name and no collection method given; skipped

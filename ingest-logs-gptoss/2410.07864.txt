@@ -1,0 +1,15 @@
+# dropped after every retry
+pages 19-21: training RDT-1B on 46 pre‑training datasets (including various public robot datasets): page 20: 'Our pre‑training dataset collection includes 46⟨25⟩ datasets, with a total scale of 1⟨26⟩ M+ trajectories and 21⟨27⟩ TB, making it the largest pre‑training collection of robotics datasets to date.' is not on that page word for word
+pages 19-21: training RDT-1B on Mobile ALOHA Dataset: page 21: 'Our fine‑tuning dataset is created using Mobile ALOHA robot (Fu et al., 2024), including 300 + tasks, 6⟨11⟩ K+ trajectories, and 3⟨12⟩ M+ frames.' is not on that page word for word
+pages 7-9: model RDT-1B: page 9: 'RDT (ours) | 50⟨16⟩ | 62.5⟨17⟩ | 100⟨18⟩' is not on that page word for word
+pages 7-9: model ACT: page 8: 'Baselines. To comprehensively evaluate RDT, we consider the most advanced baselines in robotic foundation models and bimanual manipulation, including Action Chunking with Transformers (ACT) (Zhao et al., 2023), OpenVLA (Kim et al., 2024), and Octo (Ghosh et al., 2023).' is not on that page word for word
+pages 7-9: model OpenVLA: page 8: 'Baselines. To comprehensively evaluate RDT, we consider the most advanced baselines in robotic foundation models and bimanual manipulation, including Action Chunking with Transformers (ACT) (Zhao et al., 2023), OpenVLA (Kim et al., 2024), and Octo (Ghosh et al., 2023).' is not on that page word for word
+pages 7-9: model Octo: page 8: 'Baselines. To comprehensively evaluate RDT, we consider the most advanced baselines in robotic foundation models and bimanual manipulation, including Action Chunking with Transformers (ACT) (Zhao et al., 2023), OpenVLA (Kim et al., 2024), and Octo (Ghosh et al., 2023).' is not on that page word for word
+pages 7-9: dataset Multi‑robot pre‑training data: page 7: 'Specifically, our collection of pre‑training datasets includes 46 datasets of various robots, with a total size of 1⟨1⟩\u202fM+ trajectories and 21⟨2⟩\u202fTB.' is not on that page word for word
+pages 7-9: dataset Target robot bimanual fine‑tuning dataset: page 7: 'We have collected 6\u202fK+ trajectories, making our dataset one of the largest bimanual datasets nowadays; we consider 300+ challenging tasks, covering most manipulation task types, from pick-and-place to plugging cables, even including writing math equations.' is not on that page word for word
+
+# notes
+pages 22-24: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+pages 28-28: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training RDT-1B on Multi‑robot pre‑training data: no dataset row with that name and no collection method given; skipped
+training RDT-1B on Target robot bimanual fine‑tuning dataset: no dataset row with that name and no collection method given; skipped

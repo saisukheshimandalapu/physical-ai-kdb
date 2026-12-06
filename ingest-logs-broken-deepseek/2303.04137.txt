@@ -1,0 +1,4 @@
+# dropped after every retry
+
+# notes
+training ResNet on ImageNet-21k: no dataset row with that name and no collection method given; skipped

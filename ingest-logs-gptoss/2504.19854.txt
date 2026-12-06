@@ -1,0 +1,4 @@
+# dropped after every retry
+pages 4-6: model OpenVLA: page 6: 'OpenVLA (Kim et al., 2024): A VLA model is built upon a Llama 2 language model(Touvron et al., 2023) combined with a visual encoder that integrates pretrained features from DINOv2.' is not on that page word for word
+
+# notes

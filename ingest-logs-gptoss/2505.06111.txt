@@ -1,0 +1,7 @@
+# dropped after every retry
+pages 7-9: model Diffusion Policy: page 8: 'Diffusion Policy [17] is a single‑task method.' is not on that page word for word
+pages 7-9: training UniVLA on Bridge-V2: page 7: 'UniVLA ... despite being pretrained solely on the Bridge-V2 dataset, UniVLA attains 92.5% average performance...' is not on that page word for word
+pages 10-12: dataset Open X-Embodiment: page 10: 'Cross-embodiment data in OpenX [63].' is not on that page word for word
+
+# notes
+training UniVLA on Real‑world robot trajectories: no dataset row with that name and no collection method given; skipped

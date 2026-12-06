@@ -1,0 +1,9 @@
+# dropped after every retry
+pages 13-15: model RT-1: page 15: 'We use the same hyper-parameters as the original RT-1 paper [7], except for increasing the sequence length of the transformer from 6⟨11⟩ to 15⟨12⟩ to accommodate for the longer episode length.' is not on that page word for word
+pages 13-15: dataset BridgeData V1 + PTR: page 15: 'Table 6 (Dataset size and diversity ablation) Comparison of the performance of GCBC trained on only BridgeData V1 + PTR (13k trajectories, 15⟨7⟩ environments, 11⟨8⟩ skills) and GCBC trained on BridgeData V2 (60k trajectories, 24⟨9⟩ environments, 13⟨10⟩ skills).' is not on that page word for word
+pages 13-15: training Goal‑conditioned behavior cloning (GCBC) on BridgeData V1 + PTR: page 15: 'GCBC trained on only BridgeData V1 + PTR (13k trajectories, 15⟨7⟩ environments, 11⟨8⟩ skills)' is not on that page word for word
+pages 13-15: training Goal‑conditioned behavior cloning (GCBC) on BridgeData V2: page 15: 'GCBC trained on BridgeData V2 (60k trajectories, 24⟨9⟩ environments, 13⟨10⟩ skills)' is not on that page word for word
+pages 13-15: training RT-1 on BridgeData V2: page 15: 'We use the same hyper-parameters as the original RT-1 paper [7], except for increasing the sequence length of the transformer from 6⟨11⟩ to 15⟨12⟩ to accommodate for the longer episode length.' is not on that page word for word
+
+# notes
+pages 7-9: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken

@@ -1,0 +1,9 @@
+# dropped after every retry
+pages 4-6: training SimpleVLA-RL on LIBERO-Long: page 6: 'Each trajectory is then assigned a simple outcome reward (1 for success, 0 for failure) based on environment feedback.' is not on that page word for word
+
+# notes
+pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training SimpleVLA-RL on unspecified: no dataset row with that name and no collection method given; skipped
+training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped
+training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped
+training OpenVLA-OFT on unspecified: no dataset row with that name and no collection method given; skipped

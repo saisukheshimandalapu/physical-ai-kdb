@@ -1,0 +1,9 @@
+# dropped after every retry
+pages 13-15: training SmolVLA on LIBERO: page 14: 'Although we demonstrate that the model can be fine‑tuned to different robots (Table\u202f4).' is not on that page word for word
+pages 1-3: training SmolVLA on community‑collected datasets: page 2: 'SmolVLA is trained end‑to‑end on fewer than 30k episodes drawn from community‑collected datasets.' is not on that page word for word
+pages 10-12: training SmolVLA on community-collected datasets: page 10: 'During pretraining, we train for 200,000⟨1⟩ steps with a global batch size of 256⟨2⟩ on all our community datasets.' is not on that page word for word
+pages 10-12: result SmolVLA (0.45B) = 78.3: benchmark '' is not a word from the benchmark list
+
+# notes
+training SmolVLA on community‑collected datasets: no dataset row with that name and no collection method given; skipped
+training SmolVLA on Multiple (MetaWorld, LIBERO, SO-100/101 datasets): no dataset row with that name and no collection method given; skipped

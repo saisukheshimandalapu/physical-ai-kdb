@@ -1,0 +1,11 @@
+# dropped after every retry
+pages 4-6: dataset Bridge-V2: page 5: 'Our training data has 45k language-annotated trajectories from the Bridge-V2 dataset.' is not on that page word for word
+pages 4-6: dataset Franka-Tabletop: page 6: 'We use a stationary, table-mounted Franka Emika Panda 7-DoF robot arm denoted as Franka-Tabletop.' is not on that page word for word
+pages 7-9: dataset Open X-Embodiment: page 7: 'pretraining VILA-U on the OpenX dataset augmented with action-less video data' is not on that page word for word
+pages 7-9: dataset Franka‑Tabletop: page 8: 'We conduct an ablation study on the Franka‑Tabletop setup using novel, long‑horizon tasks that combine two unseen subtasks.' is not on that page word for word
+pages 7-9: training CoT-VLA on Open X-Embodiment: page 7: 'pretraining VILA-U on the OpenX dataset augmented with action-less video data' is not on that page word for word
+
+# notes
+training CoT-VLA-7B on task-specific robot demonstrations: no dataset row with that name and no collection method given; skipped
+training CoT-VLA on Franka‑Tabletop: no dataset row with that name and no collection method given; skipped
+training CoT-VLA on Franka-Tabletop: no dataset row with that name and no collection method given; skipped

@@ -1,0 +1,6 @@
+# dropped after every retry
+
+# notes
+pages 1-3: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+training π 0 (fine‑tuned) on UR5e task‑specific data: no dataset row with that name and no collection method given; skipped
+training π 0 on Fine‑tuning tasks (over 20): no dataset row with that name and no collection method given; skipped

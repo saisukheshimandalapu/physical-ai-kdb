@@ -1,0 +1,21 @@
+# dropped after every retry
+pages 7-9: training Diffusion Policy on real‑world Push‑T demonstrations: page 9: 'Diffusion Policy performed close to human level with 95% success rate and 0.8 average IoU, compared with the 0% and 20% success rate of best-performing IBC and LSTM-GMM variants.' is not on that page word for word
+pages 10-12: result Diffusion Policy = 0.58: suite '' is not a word from the benchmark list
+pages 10-12: result LSTM-GMM = 0.92: suite '' is not a word from the benchmark list
+pages 10-12: result Diffusion Policy = 0.92: suite '' is not a word from the benchmark list
+pages 10-12: result Human = 0.79: benchmark '' is not a word from the benchmark list
+pages 10-12: result Human = 1.00: benchmark '' is not a word from the benchmark list
+pages 10-12: result Human = 0.79: benchmark '' is not a word from the benchmark list
+pages 10-12: result Human = 1.00: benchmark '' is not a word from the benchmark list
+pages 10-12: result LSTM-GMM = 0.06: benchmark '' is not a word from the benchmark list
+pages 10-12: result LSTM-GMM = 0.00: benchmark '' is not a word from the benchmark list
+pages 10-12: result LSTM-GMM = 0.27: benchmark '' is not a word from the benchmark list
+pages 10-12: result LSTM-GMM = 0.00: benchmark '' is not a word from the benchmark list
+pages 10-12: result Diffusion Policy = 0.74: benchmark '' is not a word from the benchmark list
+pages 10-12: result Diffusion Policy = 0.79: benchmark '' is not a word from the benchmark list
+pages 10-12: result Diffusion Policy = 0.77: benchmark '' is not a word from the benchmark list
+pages 10-12: result Diffusion Policy = 1.00: benchmark '' is not a word from the benchmark list
+
+# notes
+training Diffusion Policy on unspecified: no dataset row with that name and no collection method given; skipped
+training Diffusion Policy on robomimic square (ph) task: no dataset row with that name and no collection method given; skipped

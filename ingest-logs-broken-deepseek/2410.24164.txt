@@ -1,0 +1,5 @@
+# dropped after every retry
+
+# notes
+training OpenVLA (UR5e only) on UR5e data: no dataset row with that name and no collection method given; skipped
+training π 0 on task-specific fine-tuning datasets: no dataset row with that name and no collection method given; skipped

@@ -1,0 +1,14 @@
+# dropped after every retry
+pages 19-21: model No Co-training: page 19: 'No Co-training policy defined above trains one diffusion for precise scene understanding and interaction by aligning sensor observations to a shared spatial frame.' is not on that page word for word
+pages 7-9: model Diffusion Policy: page 8: 'No Co-training: Trains a diffusion policy [7] using the in-domain demonstrations only.' is not on that page word for word
+pages 7-9: model DROID: page 8: 'DROID (Ours): Trains a diffusion policy, but mixes batches 50/50 between in-domain demonstrations and DROID demonstrations.' is not on that page word for word
+pages 7-9: model OXE: page 8: 'OXE [39] : Trains a diffusion policy, but mixes batches of the Open X-Embodiment dataset (OXE).' is not on that page word for word
+pages 7-9: dataset DROID: page 7: 'All data is collected using the DROID hardware stack for policy evaluations.' is not on that page word for word
+pages 7-9: training Diffusion Policy on in-domain demonstrations: page 8: 'No Co-training: Trains a diffusion policy [7] using the in-domain demonstrations only.' is not on that page word for word
+pages 7-9: training DROID on DROID: page 8: 'DROID (Ours): Trains a diffusion policy, but mixes batches 50/50 between in-domain demonstrations and DROID demonstrations.' is not on that page word for word
+pages 7-9: training OXE on Open X-Embodiment: page 8: 'OXE [39] : Trains a diffusion policy, but mixes batches of the Open X-Embodiment dataset (OXE).' is not on that page word for word
+
+# notes
+pages 22-24: the model run failed (Invalid response from openai chat completions endpoint: 1 validation error for ChatCompletion); nothing taken
+model DROID: the name already belongs to a paper or dataset row; skipped
+training DROID on DROID: no dataset row with that name and no collection method given; skipped

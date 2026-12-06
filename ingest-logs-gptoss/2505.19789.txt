@@ -1,0 +1,7 @@
+# dropped after every retry
+pages 7-9: result PPO (RL fine‑tuning) = 42.6: benchmark '' is not a word from the benchmark list
+
+# notes
+training OpenVLA on pick‑and‑place task (RL interaction): no dataset row with that name and no collection method given; skipped
+training OpenVLA-OFT on simulation environment (LIBERO-like): no dataset row with that name and no collection method given; skipped
+training RL fine-tuning on unspecified simulation dataset: no dataset row with that name and no collection method given; skipped

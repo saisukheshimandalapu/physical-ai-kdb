@@ -1,0 +1,7 @@
+# dropped after every retry
+pages 4-6: model RT-1-X: page 4: 'RT-1-X both take images and a text instruction as input and output discretized end-effector actions.' is not on that page word for word
+pages 4-6: dataset Open X‑Embodiment robotics data mixture: page 4: 'We define the robotics data mixture used across all of the experiments as the data from 9 manipulators, and taken from RT‑1, QT‑Opt, Bridge, Task Agnostic Robot Play, Jaco Play, Cable Routing, RoboTurk, NYU VINN, Austin VIOLA.' is not on that page word for word
+pages 1-3: model RT-X: page 2: 'We show that the resulting models, which we call RT-X, can improve over policies trained only on data from the evaluation domain.' is not on that page word for word
+pages 1-3: training RT-X on Open X-Embodiment: page 2: 'We show that the resulting models, which we call RT-X, can improve over policies trained only on data from the evaluation domain.' is not on that page word for word
+
+# notes

@@ -1,0 +1,5 @@
+# dropped after every retry
+pages 4-6: dataset Open X‑Embodiment: page 5: 'OpenVLA is pre‑trained on the OpenX dataset, which consists of ...' is not on that page word for word
+pages 4-6: training OpenVLA on Open X‑Embodiment: page 5: 'OpenVLA is pre‑trained on the OpenX dataset, which consists of ...' is not on that page word for word
+
+# notes

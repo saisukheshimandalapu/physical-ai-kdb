@@ -1,0 +1,11 @@
+# dropped after every retry
+pages 7-9: result MCIL = 53.9%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 12.9%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 2.5%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 38.6%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 51.8%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 54.2%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 0.8%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+pages 7-9: result MCIL = 40.7%: suite 'Static Camera Gripper Camera Tactile' is not a word from the benchmark list
+
+# notes

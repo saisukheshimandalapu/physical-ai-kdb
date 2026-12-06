@@ -1,0 +1,1072 @@
+=== [1/30] 2406.09246  04:41
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 1 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 19-21: 1 models, 1 datasets, 1 training, 0 results
+  pages 28-30 ...
+    pages 10-12: 3 models, 3 datasets, 2 training, 0 results
+  pages 31-33 ...
+    pages 1-3: 4 models, 1 datasets, 2 training, 0 results
+  pages 34-36 ...
+    pages 25-27: 4 models, 1 datasets, 0 training, 0 results
+  pages 37-37 ...
+    pages 4-6: 9 models, 3 datasets, 5 training, 0 results
+    pages 37-37: 3 models, 1 datasets, 2 training, 25 results
+    pages 7-9: 8 models, 2 datasets, 3 training, 0 results
+    pages 28-30: 4 models, 1 datasets, 1 training, 0 results
+    pages 34-36: 5 models, 3 datasets, 5 training, 0 results
+    pages 31-33: 8 models, 2 datasets, 4 training, 0 results
+49 models, 19 datasets, 25 training links, 25 results read; 67 rows written
+=== [2/30] 2112.03227  04:42
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-10 ...
+    pages 1-3: 1 models, 1 datasets, 0 training, 0 results
+    pages 10-10: 0 models, 1 datasets, 0 training, 0 results
+    pages 4-6: 2 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 1 models, 0 datasets, 0 training, 72 results
+4 models, 3 datasets, 1 training links, 72 results read; 77 rows written
+=== [3/30] 2212.06817  04:43
+   Building kdb-agent @ file:///Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb
+      Built kdb-agent @ file:///Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb
+Uninstalled 1 package in 1ms
+Installed 1 package in 1ms
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 1 models, 1 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 4-6: 1 models, 1 datasets, 1 training, 0 results
+  pages 25-27 ...
+    pages 22-24: 2 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 1-3: 3 models, 1 datasets, 1 training, 0 results
+  pages 31-31 ...
+    pages 13-15: 4 models, 1 datasets, 1 training, 0 results
+    pages 25-27: 1 models, 3 datasets, 2 training, 0 results
+    pages 7-9: 4 models, 1 datasets, 4 training, 0 results
+    pages 31-31: 3 models, 0 datasets, 1 training, 0 results
+    pages 10-12: 4 models, 2 datasets, 2 training, 0 results
+    pages 28-30: 3 models, 1 datasets, 1 training, 0 results
+26 models, 11 datasets, 14 training links, 0 results read; 22 rows written
+note training RT-1 on ImageNet: no dataset row with that name and no collection method given; skipped
+note training RT-1 on ImageNet: no dataset row with that name and no collection method given; skipped
+=== [4/30] 2304.13705  04:44
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 5 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 2 models, 2 datasets, 1 training, 0 results
+    pages 7-9: 5 models, 1 datasets, 2 training, 0 results
+    pages 10-12: 3 models, 2 datasets, 2 training, 0 results
+    pages 16-18: 5 models, 0 datasets, 0 training, 0 results
+21 models, 5 datasets, 5 training links, 0 results read; 20 rows written
+=== [5/30] 2308.12952  04:45
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 6 models, 2 datasets, 6 training, 0 results
+    pages 1-3: 0 models, 3 datasets, 0 training, 0 results
+    pages 13-15: 6 models, 1 datasets, 2 training, 0 results
+    pages 7-9: 9 models, 1 datasets, 3 training, 0 results
+21 models, 7 datasets, 11 training links, 0 results read; 22 rows written
+=== [6/30] 2303.04137  04:46
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 1 models, 0 datasets, 0 training, 0 results
+  pages 19-19 ...
+    pages 1-3: 3 models, 0 datasets, 0 training, 0 results
+    pages 19-19: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 5 models, 1 datasets, 0 training, 0 results
+    pages 16-18: 8 models, 3 datasets, 2 training, 0 results
+    pages 10-12: 4 models, 4 datasets, 4 training, 0 results
+    pages 7-9: 10 models, 4 datasets, 1 training, 0 results
+31 models, 12 datasets, 7 training links, 0 results read; 32 rows written
+note training ResNet on ImageNet-21k: no dataset row with that name and no collection method given; skipped
+=== [7/30] 2306.03310  04:47
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 1-3: 0 models, 1 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 10-12: 0 models, 1 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 16-18: 3 models, 0 datasets, 0 training, 0 results
+  pages 31-33 ...
+    pages 28-30: 3 models, 0 datasets, 0 training, 0 results
+  pages 34-36 ...
+    pages 19-21: 6 models, 0 datasets, 0 training, 0 results
+  pages 37-39 ...
+    pages 37-39: 0 models, 0 datasets, 0 training, 0 results
+  pages 40-42 ...
+    pages 31-33: 3 models, 0 datasets, 0 training, 0 results
+  pages 43-44 ...
+    pages 40-42: 3 models, 0 datasets, 0 training, 0 results
+    pages 43-44: 0 models, 0 datasets, 0 training, 0 results
+    pages 34-36: 3 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 3 models, 2 datasets, 3 training, 0 results
+    pages 25-27: 3 models, 1 datasets, 1 training, 48 results
+    pages 7-9: 3 models, 0 datasets, 3 training, 60 results
+30 models, 5 datasets, 7 training links, 108 results read; 133 rows written
+=== [8/30] 2310.08864  04:49
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+    pages 7-9: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 3 models, 2 datasets, 3 training, 0 results
+    pages 4-6: 5 models, 3 datasets, 4 training, 0 results
+8 models, 5 datasets, 7 training links, 0 results read; 16 rows written
+note training RT-2-PaLI-X on WebLI: no dataset row with that name and no collection method given; skipped
+=== [9/30] 2307.15818  04:50
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 7 models, 0 datasets, 0 training, 0 results
+  pages 25-26 ...
+    pages 4-6: 9 models, 0 datasets, 0 training, 0 results
+    pages 25-26: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 6 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 2 models, 1 datasets, 1 training, 0 results
+    pages 19-21: 8 models, 4 datasets, 3 training, 0 results
+    pages 7-9: 8 models, 2 datasets, 3 training, 0 results
+40 models, 7 datasets, 7 training links, 0 results read; 25 rows written
+=== [10/30] 2411.19650  04:51
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-20 ...
+    pages 19-20: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 1 models, 0 datasets, 0 training, 9 results
+    pages 1-3: 11 models, 1 datasets, 2 training, 0 results
+    pages 13-15: 9 models, 2 datasets, 4 training, 0 results
+    pages 7-9: 3 models, 2 datasets, 6 training, 48 results
+    pages 4-6: 5 models, 1 datasets, 3 training, 85 results
+29 models, 6 datasets, 15 training links, 142 results read; 172 rows written
+=== [11/30] 2403.12945  04:52
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: 0 models, 1 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 1 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 10-12: 0 models, 1 datasets, 0 training, 0 results
+  pages 25-26 ...
+    pages 7-9: 1 models, 2 datasets, 2 training, 0 results
+    pages 25-26: 0 models, 0 datasets, 0 training, 0 results
+    pages 19-21: 1 models, 1 datasets, 2 training, 0 results
+    pages 16-18: 3 models, 1 datasets, 3 training, 0 results
+    pages 22-24: 1 models, 4 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 4 datasets, 0 training, 0 results
+7 models, 15 datasets, 7 training links, 0 results read; 12 rows written
+=== [12/30] 2405.12213  04:54
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 7 models, 1 datasets, 1 training, 0 results
+    pages 1-3: 4 models, 1 datasets, 1 training, 0 results
+    pages 16-17: 2 models, 2 datasets, 1 training, 0 results
+    pages 13-15: 4 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 7 models, 1 datasets, 2 training, 0 results
+24 models, 6 datasets, 6 training links, 0 results read; 19 rows written
+=== [13/30] 2410.07864  04:55
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+  pages 22-24 ...
+    pages 1-3: 1 models, 2 datasets, 2 training, 0 results
+  pages 25-27 ...
+    pages 4-6: 3 models, 2 datasets, 2 training, 0 results
+  pages 28-28 ...
+    pages 28-28: 1 models, 0 datasets, 0 training, 0 results
+    pages 25-27: 4 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 5 models, 2 datasets, 2 training, 0 results
+    pages 22-24: 1 models, 11 datasets, 7 training, 0 results
+    pages 19-21: 3 models, 8 datasets, 2 training, 0 results
+    pages 7-9: 7 models, 2 datasets, 2 training, 0 results
+25 models, 27 datasets, 17 training links, 0 results read; 46 rows written
+=== [14/30] 2412.14058  04:56
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 6 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 1-3: 1 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 13-15: 27 models, 2 datasets, 0 training, 0 results
+  pages 25-27 ...
+    pages 22-24: 7 models, 0 datasets, 0 training, 0 results
+  pages 28-30 ...
+    pages 25-27: 4 models, 1 datasets, 1 training, 0 results
+  pages 31-33 ...
+    pages 7-9: 12 models, 1 datasets, 1 training, 90 results
+  pages 34-36 ...
+    pages 34-36: 0 models, 0 datasets, 0 training, 0 results
+  pages 37-37 ...
+    pages 37-37: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 7 models, 4 datasets, 3 training, 120 results
+    pages 4-6: 5 models, 2 datasets, 2 training, 2 results
+    pages 31-33: 4 models, 0 datasets, 0 training, 238 results
+    pages 28-30: 8 models, 1 datasets, 8 training, 352 results
+    pages 19-21: 13 models, 4 datasets, 5 training, 262 results
+94 models, 15 datasets, 20 training links, 1064 results read; 1173 rows written
+=== [15/30] 2405.05941  04:59
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-22 ...
+    pages 4-6: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 1 models, 0 datasets, 0 training, 0 results
+    pages 22-22: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 3 models, 1 datasets, 0 training, 0 results
+    pages 7-9: 9 models, 2 datasets, 1 training, 0 results
+    pages 19-21: 9 models, 3 datasets, 1 training, 206 results
+22 models, 6 datasets, 2 training links, 206 results read; 732 rows written
+=== [16/30] 2409.12514  05:02
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-8 ...
+    pages 4-6: 7 models, 1 datasets, 1 training, 0 results
+    pages 7-8: 11 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 12 models, 1 datasets, 1 training, 0 results
+30 models, 2 datasets, 2 training links, 0 results read; 24 rows written
+=== [17/30] 2412.10345  05:02
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 4 models, 1 datasets, 2 training, 10 results
+    pages 7-9: 4 models, 3 datasets, 3 training, 0 results
+    pages 1-3: 8 models, 2 datasets, 3 training, 0 results
+    pages 10-12: 11 models, 1 datasets, 1 training, 0 results
+    pages 16-18: 2 models, 1 datasets, 1 training, 2 results
+    pages 4-6: 9 models, 1 datasets, 6 training, 42 results
+38 models, 9 datasets, 16 training links, 54 results read; 310 rows written
+=== [18/30] 2410.24164  05:05
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 13-15: 2 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 1 models, 1 datasets, 1 training, 0 results
+    pages 16-17: 2 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 1 models, 3 datasets, 3 training, 0 results
+    pages 7-9: 8 models, 2 datasets, 8 training, 0 results
+    pages 4-6: 3 models, 2 datasets, 4 training, 0 results
+17 models, 8 datasets, 16 training links, 0 results read; 28 rows written
+note training OpenVLA (UR5e only) on UR5e data: no dataset row with that name and no collection method given; skipped
+note training π 0 on task-specific fine-tuning datasets: no dataset row with that name and no collection method given; skipped
+=== [19/30] 2503.22020  05:07
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-13 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 2 models, 2 datasets, 1 training, 0 results
+    pages 13-13: 0 models, 5 datasets, 5 training, 0 results
+    pages 4-6: 6 models, 5 datasets, 6 training, 20 results
+    pages 7-9: 5 models, 4 datasets, 2 training, 0 results
+13 models, 16 datasets, 14 training links, 20 results read; 51 rows written
+=== [20/30] 2503.19757  05:08
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-17 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 9 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 5 models, 1 datasets, 2 training, 0 results
+    pages 16-17: 4 models, 2 datasets, 0 training, 129 results
+    pages 13-15: 7 models, 5 datasets, 5 training, 0 results
+    pages 4-6: 8 models, 2 datasets, 3 training, 109 results
+33 models, 11 datasets, 11 training links, 238 results read; 454 rows written
+=== [21/30] 2501.09747  05:11
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-19 ...
+    pages 19-19: 0 models, 0 datasets, 0 training, 0 results
+    pages 10-12: 3 models, 3 datasets, 4 training, 0 results
+    pages 1-3: 5 models, 1 datasets, 2 training, 0 results
+    pages 7-9: 8 models, 3 datasets, 3 training, 0 results
+    pages 4-6: 6 models, 4 datasets, 1 training, 0 results
+    pages 16-18: 6 models, 5 datasets, 4 training, 0 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2501.09747 ended with exit 1; continuing
+=== [22/30] 2503.14734  05:13
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 3 models, 1 datasets, 2 training, 0 results
+  pages 19-21 ...
+    pages 10-12: 1 models, 5 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 7-9: 1 models, 2 datasets, 2 training, 0 results
+  pages 25-27 ...
+    pages 1-3: 4 models, 0 datasets, 1 training, 0 results
+  pages 28-30 ...
+    pages 19-21: 2 models, 0 datasets, 0 training, 0 results
+  pages 31-33 ...
+    pages 31-33: 0 models, 0 datasets, 0 training, 0 results
+  pages 34-36 ...
+    pages 34-36: 0 models, 0 datasets, 0 training, 0 results
+    pages 28-30: 1 models, 19 datasets, 19 training, 0 results
+    pages 22-24: 6 models, 1 datasets, 1 training, 0 results
+    pages 4-6: 2 models, 4 datasets, 3 training, 0 results
+    pages 25-27: 2 models, 0 datasets, 1 training, 0 results
+    pages 16-18: 4 models, 3 datasets, 1 training, 0 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2503.14734 ended with exit 1; continuing
+=== [23/30] 2504.19854  05:14
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-16 ...
+    pages 16-16: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 8 models, 2 datasets, 2 training, 0 results
+    pages 4-6: 4 models, 4 datasets, 3 training, 0 results
+    pages 13-15: 4 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 6 models, 2 datasets, 1 training, 30 results
+    pages 10-12: 13 models, 2 datasets, 4 training, 0 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2504.19854 ended with exit 1; continuing
+=== [24/30] 2502.19645  05:15
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: 6 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 7-9: 7 models, 1 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 19-21: 1 models, 0 datasets, 0 training, 0 results
+    pages 13-15: 9 models, 1 datasets, 6 training, 0 results
+    pages 16-18: 6 models, 3 datasets, 3 training, 0 results
+    pages 22-24: 3 models, 0 datasets, 1 training, 25 results
+    pages 4-6: 8 models, 1 datasets, 1 training, 52 results
+    pages 1-3: 7 models, 1 datasets, 1 training, 3 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2502.19645 ended with exit 1; continuing
+=== [25/30] 2505.19789  05:16
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 10-12: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 1-3: 0 models, 0 datasets, 0 training, 0 results
+    pages 16-18: 1 models, 1 datasets, 1 training, 0 results
+    pages 7-9: 3 models, 1 datasets, 2 training, 0 results
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 2 models, 2 datasets, 2 training, 0 results
+    pages 19-21: 2 models, 0 datasets, 0 training, 96 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2505.19789 ended with exit 1; continuing
+=== [26/30] 2509.09674  05:18
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 4-6: 1 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 19-21: 0 models, 0 datasets, 0 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+    pages 7-9: 1 models, 1 datasets, 0 training, 0 results
+    pages 16-18: 4 models, 1 datasets, 1 training, 0 results
+    pages 13-15: 3 models, 2 datasets, 4 training, 20 results
+    pages 10-12: 11 models, 3 datasets, 3 training, 40 results
+    pages 1-3: 3 models, 0 datasets, 0 training, 2 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2509.09674 ended with exit 1; continuing
+=== [27/30] 2506.01844  05:19
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 16-18: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-21 ...
+    pages 4-6: 5 models, 1 datasets, 1 training, 0 results
+  pages 22-24 ...
+    pages 22-24: 0 models, 0 datasets, 0 training, 0 results
+    pages 19-21: 0 models, 1 datasets, 0 training, 0 results
+    pages 7-9: 1 models, 6 datasets, 0 training, 0 results
+    pages 10-12: 8 models, 2 datasets, 2 training, 40 results
+    pages 1-3: 10 models, 1 datasets, 1 training, 0 results
+    pages 13-15: 2 models, 1 datasets, 2 training, 150 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2506.01844 ended with exit 1; continuing
+=== [28/30] 2501.15830  05:21
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 4 models, 8 datasets, 2 training, 0 results
+  pages 19-20 ...
+    pages 10-12: 1 models, 1 datasets, 3 training, 0 results
+    pages 1-3: 15 models, 2 datasets, 2 training, 0 results
+    pages 16-18: 11 models, 5 datasets, 2 training, 15 results
+    pages 19-20: 2 models, 0 datasets, 0 training, 210 results
+    pages 7-9: 8 models, 5 datasets, 5 training, 125 results
+    pages 4-6: 11 models, 6 datasets, 15 training, 176 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2501.15830 ended with exit 1; continuing
+=== [29/30] 2505.06111  05:26
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+    pages 1-3: 20 models, 2 datasets, 3 training, 0 results
+    pages 7-9: 9 models, 4 datasets, 6 training, 2 results
+    pages 10-12: 5 models, 3 datasets, 3 training, 34 results
+    pages 16-18: 4 models, 5 datasets, 8 training, 111 results
+    pages 4-6: 12 models, 5 datasets, 6 training, 45 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2505.06111 ended with exit 1; continuing
+=== [30/30] 2504.16054  05:28
+  pages 1-3 ...
+  pages 4-6 ...
+  pages 7-9 ...
+  pages 10-12 ...
+  pages 13-15 ...
+  pages 16-18 ...
+    pages 13-15: 0 models, 0 datasets, 0 training, 0 results
+  pages 19-19 ...
+    pages 1-3: 2 models, 0 datasets, 2 training, 0 results
+    pages 10-12: 4 models, 0 datasets, 2 training, 0 results
+    pages 7-9: 2 models, 2 datasets, 5 training, 0 results
+    pages 16-18: 3 models, 0 datasets, 0 training, 0 results
+    pages 19-19: 2 models, 0 datasets, 0 training, 0 results
+    pages 4-6: 3 models, 4 datasets, 4 training, 0 results
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 298, in parse
+    extras[k] = v.decode("utf-8")
+                ^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9a in position 9: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/bin/kdb", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 56, in main
+    return _ingest(toml, root, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/cli.py", line 81, in _ingest
+    done = ingest.ingest(ctx, args.pdf, agent, cfg.context, origin=args.origin)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 369, in ingest
+    return Ingested(paper, facts, rows, check(ctx, rows), notes + more)
+                                        ^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/kdbagent/ingest.py", line 414, in check
+    return KdbTools(ctx.root, ctx=ctx).check_pages(rows) if rows else Checked()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/tools.py", line 117, in check_pages
+    G.ground(self.root, pages=paths, lake=lake, store=store)):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 348, in ground
+    checked += check_rows(root, lake, store, Library(), wanted, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 295, in check_rows
+    checked += check_value(media, lib, col, value, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 320, in check_value
+    checked += check_ref(media, lib, ref, sid, rel, report)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 273, in check_ref
+    check_paper(paper, marked, f"no media row annotates {ref.sha256}", source, rel, report)
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in check_paper
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 189, in <genexpr>
+    elif not any(page_no <= c.pages and any(iou(bbox, h) >= MIN_IOU for h in c.highlights(page_no)) for c in copies):
+                                                                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/kdb_tools/ground.py", line 59, in highlights
+    for annot in page.annots:
+                 ^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 332, in annots
+    parsed = list(map(parse, raw))
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saisukheshimandalapu/eng-ai-agents/project/physical-ai-kdb/.venv/lib/python3.11/site-packages/pdfplumber/page.py", line 301, in parse
+    extras[k] = v.decode("utf-16")
+                ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'utf-16-le' codec can't decode byte 0x6e in position 24: truncated data
+!!! 2504.16054 ended with exit 1; continuing

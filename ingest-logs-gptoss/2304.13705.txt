@@ -1,0 +1,8 @@
+# dropped after every retry
+pages 13-15: model VINN: page 15: 'For VINN, the k used when retrieving two single-use plastic cups that has 2 mm clearance when stacked.' is not on that page word for word
+pages 13-15: result BeT = 0: benchmark '' is not a word from the benchmark list
+pages 13-15: result VINN = 2: benchmark '' is not a word from the benchmark list
+pages 13-15: result User Study = 2: benchmark '' is not a word from the benchmark list
+pages 13-15: result User Study = 2: benchmark '' is not a word from the benchmark list
+
+# notes

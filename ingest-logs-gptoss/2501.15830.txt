@@ -1,0 +1,34 @@
+# dropped after every retry
+pages 7-9: training SpatialVLA on BridgeData V2: page 7: 'SpatialVLA is fine-tuned on the corresponding dataset for 200 epochs using LoRA (r = 32, α = 32), which incorporates spatial embedding adaption.' is not on that page word for word
+pages 16-18: result SpatialVLA = 90: the number tagged ⟨1⟩ on page 16 is 72.7, not 90
+pages 16-18: result SpatialVLA = 95: task '' is not a word from the task list
+pages 4-6: model RT-1: page 6: 'RT‑1 [6] (Begin) | 2.7%⟨4⟩ | 5.0%⟨5⟩ | 13.9%⟨6⟩ | 6.8%⟨7⟩ | 2.2%⟨8⟩ | 4.0%⟨9⟩ | 6.9%⟨10⟩ | 4.2%⟨11⟩' is not on that page word for word
+pages 4-6: model RT-1-X: page 6: 'RT‑1‑X [13] | 56.7%⟨41⟩ | 31.7%⟨42⟩ | 59.7%⟨43⟩ | 53.4%⟨44⟩ | 49.0%⟨45⟩ | 32.3%⟨46⟩ | 29.4%⟨47⟩ | 39.6%⟨48⟩' is not on that page word for word
+pages 4-6: model RT-2-X: page 6: 'RT‑2‑X [13] | 78.7%⟨49⟩ | 77.9%⟨50⟩ | 25.0%⟨51⟩ | 60.7%⟨52⟩ | 82.3%⟨53⟩ | 79.2%⟨54⟩ | 35.3%⟨55⟩ | 64.3%⟨56⟩' is not on that page word for word
+pages 4-6: model Octo-Base: page 6: 'Octo‑Base [48] | 17.0%⟨57⟩ | 4.2%⟨58⟩ | 22.7%⟨59⟩ | 16.8%⟨60⟩ | 0.6%⟨61⟩ | 3.1%⟨62⟩ | 1.1%⟨63⟩ | 1.1%⟨64⟩' is not on that page word for word
+pages 4-6: model Octo-Small: page 6: 'Octo‑Small [48] | 77.8%⟨128⟩ | 47.2%⟨129⟩ | 27.8%⟨130⟩ | 9.7%⟨131⟩ | 40.3%⟨132⟩ | 4.2%⟨133⟩ | 87.5%⟨134⟩ | 56.9%⟨135⟩ | 30.0%⟨136⟩' is not on that page word for word
+pages 4-6: model OpenVLA: page 6: 'OpenVLA [30] | 16.3%⟨65⟩ | 46.2%⟨66⟩ | 35.6%⟨67⟩ | 27.7%⟨68⟩ | 54.5%⟨69⟩ | 47.7%⟨70⟩ | 17.7%⟨71⟩ | 39.8%⟨72⟩' is not on that page word for word
+pages 4-6: model TraceVLA: page 6: 'TraceVLA [71] | 28.0%⟨33⟩ | 53.7%⟨34⟩ | 57.0%⟨35⟩ | 42.0%⟨36⟩ | 60.0%⟨37⟩ | 56.4%⟨38⟩ | 31.0%⟨39⟩ | 45.0%⟨40⟩' is not on that page word for word
+pages 4-6: model RoboVLM (zero‑shot): page 6: 'RoboVLM (zero‑shot) [32] | 72.7%⟨73⟩ | 66.3%⟨74⟩ | 26.8%⟨75⟩ | 56.3%⟨76⟩ | 68.3%⟨77⟩ | 56.0%⟨78⟩ | 8.5%⟨79⟩ | 46.3%⟨80⟩' is not on that page word for word
+pages 4-6: model RoboVLM (fine‑tuning): page 6: 'RoboVLM (fine‑tuning) [32] | 77.3%⟨81⟩ | 61.7%⟨82⟩ | 43.5%⟨83⟩ | 63.4%⟨84⟩ | 75.6%⟨85⟩ | 60.0%⟨86⟩ | 10.6%⟨87⟩ | 51.3%⟨88⟩' is not on that page word for word
+pages 4-6: model HPT: page 6: 'HPT [65] | 56.0%⟨29⟩ | 60.0%⟨30⟩ | 24.0%⟨31⟩ | 46.0%⟨32⟩' is not on that page word for word
+pages 4-6: dataset Open X‑Embodiment (OXE): page 4: 'Pre‑training dataset mixture consists of a subset … of OXE [13] and the RH20T dataset [18].' is not on that page word for word
+pages 4-6: dataset RH20T: page 4: 'the RH20T dataset [18] …' is not on that page word for word
+pages 4-6: dataset BridgeData V2: page 6: 'Fine‑tuning on BridgeData V2 [64] …' is not on that page word for word
+pages 4-6: dataset SimplerEnv: page 5: 'We evaluate SpatialVLA across 7⟨1⟩ robot learning scenarios, 16⟨2⟩ real‑robot tasks, and 48⟨3⟩ simulation setups … using the SimplerEnv simulation benchmark [35].' is not on that page word for word
+pages 4-6: dataset LIBERO: page 5: 'We assess the fine‑tuning efficacy of our method in both simulation and real‑world settings, including LIBERO [36] and new Franka robot setups …' is not on that page word for word
+pages 4-6: training SpatialVLA on Open X‑Embodiment (OXE) & RH20T: page 4: 'We train SpatialVLA from Paligemma2 backbone … on a cross‑robot dataset mixture with 1.1⟨8⟩ Million real robot demonstrations …' is not on that page word for word
+pages 4-6: training SpatialVLA on Open X‑Embodiment (OXE) & RH20T: page 5: 'At the beginning of pre‑training, the embeddings of text tokens Etext are frozen …' is not on that page word for word
+pages 4-6: training SpatialVLA on BridgeData V2: page 5: 'In the post‑training stage, we fine‑tune our model with robot‑specific demonstrations …' is not on that page word for word
+pages 4-6: result SpatialVLA (zero‑shot) = 81.0%: suite 'Pick Coke Can' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (fine‑tuning) = 86.0%: suite 'Pick Coke Can' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (zero‑shot) = 89.5%: suite 'Pick Coke Can' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (fine‑tuning) = 88.0%: suite 'Pick Coke Can' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (zero‑shot) = 36.2%: suite 'Put Spoon on Towel' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (fine‑tuning) = 41.8%: suite 'Put Spoon on Towel' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (zero‑shot) = 71.9%: suite 'Pick Coke Can' is not a word from the benchmark list
+pages 4-6: result SpatialVLA (fine‑tuning) = 72.7%: suite 'Pick Coke Can' is not a word from the benchmark list
+
+# notes
+dataset BC-Z: the name already belongs to a paper or model row; skipped
+training SpatialVLA on Bridge, Fractal, Droid, BC-Z, Kuka, RH20T, Stanford Hydra, Language Table, Taco Play, ...: no dataset row with that name and no collection method given; skipped

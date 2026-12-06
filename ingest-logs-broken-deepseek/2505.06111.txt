@@ -1,0 +1,5 @@
+# dropped after every retry
+
+# notes
+dataset GNM: the name already belongs to a paper or model row; skipped
+training UniVLA on GNM: no dataset row with that name and no collection method given; skipped
