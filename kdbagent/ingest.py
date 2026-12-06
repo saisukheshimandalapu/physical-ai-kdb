@@ -48,6 +48,7 @@ PARALLEL = 6  # chunks of one paper read at the same time
 LIMITS = UsageLimits(request_limit=150)  # model calls per chunk, tool calls and retries included
 CHUNK_TIMEOUT = 240  # seconds one try of one chunk may take
 CHUNK_ATTEMPTS = 4  # tries per chunk when the provider fails mid-answer
+INGEST_MAX_TOKENS = 16384  # output tokens per call: one table can yield hundreds of results
 RETRIES = 3  # how often the model may fix its output before bad items are dropped
 PROMPT_RESERVE = 4000  # tokens kept free (within the guard's share) for instructions, schema and retries
 
@@ -267,7 +268,8 @@ def audit(deps: Deps, out: ChunkFacts) -> tuple[ChunkFacts, list[str]]:
 def make_agent(model, root: Path | None = None, settings: dict | None = None) -> Agent[Deps, ChunkFacts]:
     """The chunk agent. With the kDB root it can also call find_quote, find_value and check_pages."""
     agent = Agent(model, deps_type=Deps, output_type=ChunkFacts, instructions=INSTRUCTIONS, retries=RETRIES,
-                  toolsets=[toolset(root)] if root is not None else [], model_settings=settings or None)
+                  toolsets=[toolset(root)] if root is not None else [],
+                  model_settings={**(settings or {}), "max_tokens": INGEST_MAX_TOKENS})
 
     @agent.output_validator
     def evidence_is_where_it_says(ctx: RunContext[Deps], out: ChunkFacts) -> ChunkFacts:

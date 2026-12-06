@@ -152,8 +152,10 @@ def test_reasoning_effort_reaches_both_agents(tmp_path):
     cfg = config.load(tmp_path / "kdb.toml")
     assert config.settings_from(cfg) == {"openai_reasoning_effort": "none"}
     model = scripted({"facts": []})[0]
-    assert ingest.make_agent(model, settings=config.settings_from(cfg)).model_settings == {"openai_reasoning_effort": "none"}
-    assert ask.make_agent(model, settings=config.settings_from(cfg)).model_settings == {"openai_reasoning_effort": "none"}
+    assert ingest.make_agent(model, settings=config.settings_from(cfg)).model_settings == {
+        "openai_reasoning_effort": "none", "max_tokens": ingest.INGEST_MAX_TOKENS}
+    assert ask.make_agent(model, settings=config.settings_from(cfg)).model_settings == {
+        "openai_reasoning_effort": "none", "max_tokens": ask.ASK_MAX_TOKENS}
 
 
 def test_without_reasoning_effort_nothing_is_sent(tmp_path):
@@ -277,12 +279,25 @@ def test_the_ingest_agent_sends_back_a_quote_or_a_cell_that_is_wrong(ctx, paper)
     from kdb_tools.agent import Chunk
     cells = {(c.page, c.id): c for t in read_pdf(paper) for c in t.cells.values()}
     bad = {"models": [dict(MODEL_FACT, quote="OpenVLA is trained on one million episodes.")],
-           "results": [dict(RESULT_FACT, cell=1)]}  # cell 1 holds 84.7, not 53.7
+           "results": [dict(RESULT_FACT, cell=1, value="99.9")]}  # cell 1 holds 84.7; 99.9 is nowhere
     model, seen = scripted(bad, FACTS)
     deps = ingest.Deps(Chunk(paper, [1]), cells, Terms.load(ctx.root))
     out = ingest.make_agent(model).run_sync("PAPER text", deps=deps).output
     assert [m.quote for m in out.models] == [QUOTE] and [r.cell for r in out.results] == [2]
-    assert any("one million" in str(x) for x in seen) and any("is 84.7, not 53.7" in str(x) for x in seen)
+    assert any("one million" in str(x) for x in seen) and any("is 84.7, not 99.9" in str(x) for x in seen)
+
+
+def test_a_cell_id_one_off_from_its_number_is_corrected_not_sent_back(ctx, paper):
+    seed_robotics_terms(ctx)
+    from kdbagent.pages import read_pdf
+    from kdbagent.terms import Terms
+    from kdb_tools.agent import Chunk
+    cells = {(c.page, c.id): c for t in read_pdf(paper) for c in t.cells.values()}
+    off_by_one = {"models": [MODEL_FACT], "results": [dict(RESULT_FACT, cell=1)]}  # 53.7 is in cell 2
+    model, seen = scripted(off_by_one)
+    deps = ingest.Deps(Chunk(paper, [1]), cells, Terms.load(ctx.root))
+    out = ingest.make_agent(model).run_sync("PAPER text", deps=deps).output
+    assert [r.cell for r in out.results] == [2] and seen == []
 
 
 def test_the_ingest_agent_drops_what_it_cannot_fix(ctx, paper):

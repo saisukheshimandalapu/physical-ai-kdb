@@ -36,14 +36,19 @@ from kdb_tools.tools import KdbTools, ToolInputError
 from pydantic import BaseModel, Field
 from pydantic_ai import Agent, ModelRetry, RunContext
 
+EVIDENCE_SHOWN = 4  # evidence entries get_object shows per row; a claim may cite any of them
+ASK_MAX_TOKENS = 16384  # output tokens per model call: reasoning models think before they answer
+REQUEST_LIMIT = 24  # model calls per question, tool calls and retries included
+
 INSTRUCTIONS = """\
 You answer questions about vision-language-action (VLA) robot models using ONLY rows of a knowledge base:
 papers, models, datasets, trained_on links, results and contested claims. You never see the papers themselves.
 
 How to work:
-1. Find the rows: search by name for models, datasets and papers; use results and training for numbers and
-   training data; use sql only when those do not fit. Then get_object on each row you will cite, to see its
-   evidence entries.
+1. Find the rows: use results for numbers and training for training data; both already show each row's
+   evidence, so you can cite those rows directly. Search by name for models, datasets and papers, and call
+   get_object only for a row you will cite that results or training did not show. Use sql only when nothing
+   else fits.
 2. Write the answer as claims. Each claim is ONE short plain sentence, with no iris, brackets or citation marks
    in its text (citations are printed for you), and names the row it comes from (object = the
    row's iri) and the indexes of that row's evidence entries that support it. Cite only rows you fetched.
@@ -54,10 +59,14 @@ How to work:
    perturbation). Report each number with the paper it comes from, the introducing paper's number first, and
    say when a number comes from another paper's re-run. Never give one paper's number as the only answer
    when results shows several.
-5. If a contested row involves a result you cite, say that sources disagree and cite both.
-6. If the rows do not answer the question, set answerable to false and say in note what is missing. Do not
+5. If two or three searches find nothing that bears on the question, stop: set answerable to false. Facts
+   such as hardware, compute, authors' affiliations or training time are usually not in the rows at all.
+6. If a contested row involves a result you cite, say that sources disagree and cite both.
+7. If the rows do not answer the question, set answerable to false and say in note what is missing. Do not
    answer from general knowledge, and do not guess. A partial answer is fine if you say what is missing.
-Be brief: answer in as few claims as the question needs.
+Be brief: answer in as few claims as the question needs, and spend few tool calls. Call get_object only on
+rows you will cite, filter results by model and suite instead of listing everything, and stop searching once
+you can answer. Every row and tool result you read costs tokens.
 """
 
 
@@ -108,6 +117,14 @@ class Reader:
         return iri.rstrip("/").rsplit("/", 1)[-1] if iri else None
 
 
+def _brief_evidence(ev, n: int = 1) -> list[dict]:
+    """The first n evidence entries of a row, short: what a claim needs to cite them."""
+    if isinstance(ev, str):
+        ev = json.loads(ev)
+    return [{"index": i, "page": e.get("page"), **({"quote": e["quote"][:160]} if e.get("quote") else {}),
+             **({"value": e["value"]} if e.get("value") else {})} for i, e in enumerate((ev or [])[:n])]
+
+
 def _short(v):
     return [_short(x) for x in v] if isinstance(v, list) else v
 
@@ -120,8 +137,9 @@ def _term_match(column: str, word: str | None) -> tuple[str, list]:
 
 
 def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[Reader, Answer]:
+    # an explicit output limit: a provider's default can be used up by reasoning before the answer starts
     agent = Agent(model, deps_type=Reader, output_type=Answer, instructions=INSTRUCTIONS, retries=retries,
-                  model_settings=settings or None)
+                  model_settings={**(settings or {}), "max_tokens": ASK_MAX_TOKENS})
 
     @agent.tool
     @_retry
@@ -141,17 +159,20 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
             for row in r.rows(f"SELECT {cols} FROM {_ident(table)} WHERE {cond} LIMIT 20",
                               [f"%{t.lower()}%" for t in terms]):
                 out.append({"kind": table[:-1], **row})
-        return out[:30]
+        for row in out:
+            if isinstance(row.get("description"), str):
+                row["description"] = row["description"][:120]
+        return out[:12]
 
     @agent.tool
     @_retry
     def results(ctx: RunContext[Reader], model: str | None = None, suite: str | None = None,
-                benchmark: str | None = None, perturbation: str | None = None, limit: int = 40) -> list[dict]:
+                benchmark: str | None = None, perturbation: str | None = None, limit: int = 15) -> list[dict]:
         """Results, compact. model is a model's name or iri; suite, benchmark and perturbation are condition
         names such as LIBERO-Long, LIBERO, Camera viewpoint. Any may be left out."""
         r = ctx.deps
         sql, params = ("SELECT r.iri, m.title AS model, r.value, r.metric, r.suite, r.perturbation, r.trials, "
-                       "p.arxiv_id AS paper, p.title AS paper_title, r.embodiment FROM results r "
+                       "p.arxiv_id AS paper, r.evidence FROM results r "
                        "JOIN models m ON m.iri = r.model "
                        "LEFT JOIN papers p ON p.media = json_extract_string(CAST(r.evidence AS JSON), '$[0].sha256') "
                        "WHERE true"), []
@@ -163,10 +184,12 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
             s, p = _term_match(col, word)
             sql += s
             params += p
-        out = r.rows(sql + f" ORDER BY m.title, r.suite LIMIT {int(min(limit, 100))}", params)
+        out = r.rows(sql + f" ORDER BY m.title, r.suite LIMIT {int(min(limit, 40))}", params)
         for row in out:
-            for c in ("suite", "embodiment", "perturbation"):
+            for c in ("suite", "perturbation"):
                 row[c] = r.label(row[c])
+            row["evidence"] = _brief_evidence(row.get("evidence"))
+            r.seen.add(row["iri"])  # its evidence is shown here: it may be cited without get_object
         return out
 
     @agent.tool
@@ -174,16 +197,19 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
     def training(ctx: RunContext[Reader], model: str | None = None, dataset: str | None = None) -> list[dict]:
         """trained_on links: what a model was trained on, or which models a dataset trained (names or iris)."""
         r = ctx.deps
-        sql = ("SELECT t.iri, m.title AS model, d.title AS dataset, t.role FROM trained_on t JOIN models m ON m.iri = t.model "
+        sql = ("SELECT t.iri, m.title AS model, d.title AS dataset, t.role, t.evidence FROM trained_on t "
+               "JOIN models m ON m.iri = t.model "
                "JOIN datasets d ON d.iri = t.dataset WHERE true")
         params = []
         for alias, word in (("m", model), ("d", dataset)):
             if word:
                 sql += f" AND ({alias}.iri = ? OR lower({alias}.title) = lower(?))"
                 params += [word, word]
-        out = r.rows(sql + " LIMIT 60", params)
+        out = r.rows(sql + " LIMIT 30", params)
         for row in out:
             row["role"] = r.label(row["role"])
+            row["evidence"] = _brief_evidence(row.get("evidence"), 2)
+            r.seen.add(row["iri"])
         return out
 
     @agent.tool
@@ -202,8 +228,13 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
             ev = row.get("evidence") or []
             if isinstance(ev, str):
                 ev = json.loads(ev)
-            row["evidence"] = [{"index": i, "page": e.get("page"), "quote": e.get("quote"), "value": e.get("value")}
-                               for i, e in enumerate(ev)]
+            row["evidence"] = [{"index": i, "page": e.get("page"), "quote": (e.get("quote") or "")[:160] or None,
+                                "value": e.get("value")} for i, e in enumerate(ev[:EVIDENCE_SHOWN])]
+            if len(ev) > EVIDENCE_SHOWN:
+                row["evidence_total"] = len(ev)
+            for k, v in list(row.items()):
+                if v is None or v == []:
+                    del row[k]
         return row
 
     @agent.tool
@@ -215,7 +246,8 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
         if not re.match(r"(?is)^(select|with)\b", q) or ";" in q or \
                 re.search(r"(?i)\b(insert|update|delete|drop|create|alter|attach|copy|pragma|install|load)\b", q):
             raise ToolInputError("only one read-only SELECT is allowed")
-        return [{k: _short(v) for k, v in row.items()} for row in ctx.deps.rows(q + " LIMIT 100" if "limit" not in q.lower() else q)]
+        rows = ctx.deps.rows(q + " LIMIT 30" if "limit" not in q.lower() else q)[:30]
+        return [{k: (v[:160] if isinstance(v, str) else _short(v)) for k, v in row.items()} for row in rows]
 
     @agent.output_validator
     def claims_cite_real_evidence(ctx: RunContext[Reader], answer: Answer) -> Answer:
@@ -226,7 +258,8 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
             if row is None:
                 raise ModelRetry(f"claim cites the row {c.object}, which does not exist")
             if c.object not in ctx.deps.seen:
-                raise ModelRetry(f"call get_object on {c.object} before citing it, to check its evidence entries")
+                raise ModelRetry(f"you have not seen the evidence of {c.object}: call get_object on it, or cite a row "
+                                 "that results or training showed")
             entries = row.get("evidence") or []
             unknown = [f"evidence[{i}]" for i in c.evidence if not 0 <= i < len(entries)]
             if unknown:
@@ -236,6 +269,14 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[R
     return agent
 
 
+class Refused:
+    """What answer() returns when the call budget ran out: an unanswerable Answer and the tokens spent."""
+
+    def __init__(self, usage, note: str):
+        self.output = Answer(answerable=False, note=note)
+        self.usage = usage
+
+
 def answer(agent: Agent[Reader, Answer], ctx: Context, question: str, attempts: int = 4):
     """The model's run: .output is the Answer, .usage the tokens it took. A provider that fails mid-answer
     (OpenRouter's finish_reason 'error', a 5xx or a 429) is tried again, as ingest does."""
@@ -243,7 +284,16 @@ def answer(agent: Agent[Reader, Answer], ctx: Context, question: str, attempts: 
     from pydantic_ai.exceptions import AgentRunError
     for attempt in range(attempts):
         try:
-            return agent.run_sync(question, deps=Reader(KdbTools(ctx.root, ctx=ctx), ctx))
+            from pydantic_ai.exceptions import UsageLimitExceeded
+            from pydantic_ai.usage import RunUsage, UsageLimits
+            used = RunUsage()
+            try:
+                return agent.run_sync(question, deps=Reader(KdbTools(ctx.root, ctx=ctx), ctx), usage=used,
+                                      usage_limits=UsageLimits(request_limit=REQUEST_LIMIT))
+            except UsageLimitExceeded:
+                # the budget ran out before the agent found rows it could cite: that is a refusal
+                return Refused(used, f"No grounded answer was found within {REQUEST_LIMIT} model calls; "
+                                     "the rows searched do not hold it.")
         except AgentRunError as e:
             status = getattr(e, "status_code", None)
             transient = status in (408, 429, 500, 502, 503, 504) or "finish_reason" in str(e) \

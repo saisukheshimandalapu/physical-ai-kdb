@@ -16,6 +16,7 @@ Solo project, NYU AI course (Fall 2026). Team id: `sm14567`.
 | Submission 1 (30 papers, no row cites LIBERO-Plus) | tag `submission-1` |
 | Submission 2 (after one `ingest` of LIBERO-Plus) | tag `submission-2` |
 | Findings report (Submission 2) | [`findings-report.md`](findings-report.md) |
+| Stretch write-up: reading a paper longer than the context window | [`docs/long-papers.md`](docs/long-papers.md) |
 
 ## Layout
 
