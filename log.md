@@ -24,3 +24,11 @@
 * **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/contested to table contested
 * **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/computation to table computations
 * **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/analysis to table analyses
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/paper to table papers
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/model to table models
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/dataset to table datasets
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/trained-on to table trained_on
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/result to table results
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/contested to table contested
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/computation to table computations
+* **BindTable** (saisukheshimandalapu): bound https://kdb.aegean.ai/vla/classes/analysis to table analyses
