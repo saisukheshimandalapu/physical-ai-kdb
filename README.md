@@ -12,7 +12,7 @@ Solo project, NYU AI course (Fall 2026). Team id: `sm14567`.
 | What | Where |
 |---|---|
 | Shared Google Drive folder (lake exports of both submissions) | [Drive folder](https://drive.google.com/drive/folders/1qvt9YUi4e5VR5AVN_9qd_-f_OOnTS1Ux?usp=sharing) |
-| Demo video | DEMO_VIDEO_LINK |
+| Demo video | [Demo video](https://drive.google.com/file/d/11kxzLXKdHyIrREZBES0IzYzWR9ljKi0s/view?usp=sharing) (one take, no cuts: ask across papers with --show, a refused question, ask --save, history) |
 | Submission 1 (30 papers, no row cites LIBERO-Plus) | tag `submission-1` |
 | Submission 2 (after one `ingest` of LIBERO-Plus) | tag `submission-2` |
 | Findings report (Submission 2) | [`findings-report.md`](findings-report.md) |
